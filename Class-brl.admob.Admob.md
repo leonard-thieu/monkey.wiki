@@ -1,0 +1,143 @@
+The admob class provides simple support for the Google Admob advertising system, which allows you to add advertising to your games.
+
+## Methods
+
+- <code>[AdViewHeight](#AdViewHeight) : [Int](Type-Int) ()</code>
+- <code>[AdViewWidth](#AdViewWidth) : [Int](Type-Int) ()</code>
+- <code>[HideAdView](#HideAdView) : [Void](Return-type-Void) ()</code>
+- <code>[ShowAdView](#ShowAdView) : [Void](Return-type-Void) ( style:[Int](Type-Int), layout:[Int](Type-Int) )</code>
+
+## Functions
+
+- <code>[GetAdmob](#GetAdmob) : [Admob](Class-brl.admob.Admob) ()</code>
+
+## Detailed Discussion
+
+The admob class provides simple support for the Google Admob advertising system, which allows you to add advertising to your games.
+
+To use Admob advertising in your game:
+
+- Create an Admob account and add a new site/app for your game. You can create an Admob account at http://www.admob.com
+
+- Add the app config setting ADMOB_PUBLISHER_ID to your game. This must be set to your app's Admob 'Publisher ID'. See [App config settings](App-config-settings).
+
+- Import the brl.admob module into your game and use the Admob class to enable and disable ads as required.
+
+```monkey
+#If TARGET<>"android" And TARGET<>"ios"
+#Error "Admob is only supported on Android and iOS targets"
+#End
+
+#ADMOB_PUBLISHER_ID="ca-app-pub-3940256099942544/6300978111"    'replace with id from your admob account
+#ADMOB_ANDROID_TEST_DEVICE1="TEST_EMULATOR"
+#ADMOB_ANDROID_TEST_DEVICE2="TEST_EMULATOR"
+
+Import mojo
+Import brl.admob
+
+Class MyApp Extends App
+
+    Field admob:Admob
+    Field layout:=1
+    Field enabled:=True
+
+    Method OnCreate()
+        admob=Admob.GetAdmob()
+        admob.ShowAdView 1,layout
+        SetUpdateRate 60
+    End
+
+    Method OnUpdate()
+        If MouseHit( 0 )
+            If enabled
+                admob.HideAdView
+                enabled=False
+            Else
+                layout+=1
+                If layout=7 layout=1
+                admob.ShowAdView 1,layout
+                enabled=True
+            Endif
+        End
+    End
+
+    Method OnRender()
+        Cls
+        DrawText "Click to toggle ads!",DeviceWidth/2,DeviceHeight/2,.5,.5
+    End
+
+End
+
+Function Main()
+    New MyApp
+End
+```
+## Method Documentation
+
+<h3 id="AdViewHeight">
+
+<code>Method AdViewHeight : [Int](Type-Int) ()</code>
+</h3>
+
+Returns the height of the ad view, or 0 if the ad view is hidden.
+
+#### See also
+
+- [AdViewWidth](#AdViewWidth)
+
+<h3 id="AdViewWidth">
+
+<code>Method AdViewWidth : [Int](Type-Int) ()</code>
+</h3>
+
+Returns the width of the ad view, or 0 if the ad view is hidden.
+
+#### See also
+
+- [AdViewHeight](#AdViewHeight)
+
+<h3 id="HideAdView">
+
+<code>Method HideAdView : [Void](Return-type-Void) ()</code>
+</h3>
+
+Hides the ad view and disables ads
+
+#### See also
+
+- [ShowAdView](#ShowAdView)
+
+<h3 id="ShowAdView">
+
+<code>Method ShowAdView : [Void](Return-type-Void) ( style:[Int](Type-Int), layout:[Int](Type-Int) )</code>
+</h3>
+
+Shows the ad view and enables ads. The **style** and **layout** parameters should be one of the following:
+
+| Style | Meaning |
+| --- | --- |
+| 1 | Standard banner |
+| 2 | Smart banner portrait |
+| 3 | Smart banner landscape |
+
+| Layout | Meaning |
+| --- | --- |
+| 1 | Top left |
+| 2 | Top center |
+| 3 | Top right |
+| 4 | Bottom left |
+| 5 | Bottom center |
+| 6 | Bottom right |
+
+#### See also
+
+- [HideAdView](#HideAdView)
+
+## Function Documentation
+
+<h3 id="GetAdmob">
+
+<code>Function GetAdmob : [Admob](Class-brl.admob.Admob) ()</code>
+</h3>
+
+Get the global Admob object.

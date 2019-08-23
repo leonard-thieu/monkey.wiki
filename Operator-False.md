@@ -1,0 +1,10 @@
+Represents boolean false value.
+
+## Definition
+
+Boolean expressions evaluate to either true or false. In Monkey the operators True and False represent these two states.
+
+## See also
+
+- [True](Operator-True)
+- [Expressions](Monkey-language-reference)

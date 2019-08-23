@@ -1,0 +1,3 @@
+## Extends
+
+- <code>Throwable</code>
