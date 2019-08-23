@@ -12,4 +12,4 @@ Databuffer objects provide storage for arbitrary data.
 
 Databuffer objects provide storage for arbitrary data.
 
-For more information on databuffers, please refer to the [DataBuffer](#DataBuffer) class reference.
+For more information on databuffers, please refer to the [DataBuffer](Class-brl.databuffer.DataBuffer) class reference.

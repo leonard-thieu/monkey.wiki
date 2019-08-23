@@ -12,7 +12,7 @@ An object's handle may also be set to Null, thereby freeing the object and marki
 
 ## See also
 
-- [Classes](Monkey-language-reference)
+- [Classes](Monkey-language-reference#classes)
 
 ## Examples
 

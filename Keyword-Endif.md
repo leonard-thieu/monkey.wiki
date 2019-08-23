@@ -15,7 +15,7 @@ Endif marks the end of a conditional block. Optionally, the variant End If can b
 - [If](Keyword-If)
 - [Else](Keyword-Else)
 - [Elseif](Keyword-Elseif)
-- [Statements](Monkey-language-reference)
+- [Statements](Monkey-language-reference#statements)
 
 ## Examples
 

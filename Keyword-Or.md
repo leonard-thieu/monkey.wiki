@@ -16,7 +16,7 @@ Evaluation is performed from left to right and the operation immediately returns
 
 - [And](Keyword-And)
 - [Not](Keyword-Not)
-- [Expressions](Monkey-language-reference)
+- [Expressions](Monkey-language-reference#expressions)
 
 ## Examples
 

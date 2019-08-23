@@ -17,7 +17,7 @@ The alternative syntax provided allows the variable's type to be deduced from th
 - [Local](Keyword-Local)
 - [Global](Keyword-Global)
 - [Field](Keyword-Field)
-- [Constants](Monkey-language-reference)
+- [Constants](Monkey-language-reference#constants)
 
 ## Examples
 

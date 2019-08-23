@@ -21,10 +21,9 @@
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ( url:[String](Class-monkey.lang.String), defaultScheme:[String](Class-monkey.lang.String), defaultPort:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method New ( url:[String](Class-monkey.lang.String), defaultScheme:[String](Class-monkey.lang.String), defaultPort:[Int](Type-Int) )</code>
 
 Creates a new url object.
 
@@ -32,83 +31,72 @@ If the url does not contain a scheme or port, the appropriate **defaultScheme** 
 
 ## Property Documentation
 
-<h3 id="Domain">
+<h4 id="Domain"></h4>
 
-<code>Method Domain : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Domain : [String](Class-monkey.lang.String) ()</code>
 
 Returns the domain part of the url.
 
-<h3 id="Fragment">
+<h4 id="Fragment"></h4>
 
-<code>Method Fragment : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Fragment : [String](Class-monkey.lang.String) ()</code>
 
 Returns the anchor part of the url.
 
-<h3 id="FullPath">
+<h4 id="FullPath"></h4>
 
-<code>Method FullPath : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method FullPath : [String](Class-monkey.lang.String) ()</code>
 
 Returns the path, query and fragment parts of the url, combined with appropriate separators.
 
-<h3 id="Password">
+<h4 id="Password"></h4>
 
-<code>Method Password : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Password : [String](Class-monkey.lang.String) ()</code>
 
 Returns the password part of the url.
 
-<h3 id="Path">
+<h4 id="Path"></h4>
 
-<code>Method Path : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Path : [String](Class-monkey.lang.String) ()</code>
 
 Returns the path part of the url.
 
-<h3 id="Port">
+<h4 id="Port"></h4>
 
-<code>Method Port : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Port : [Int](Type-Int) ()</code>
 
 Returns the port part of the url.
 
-<h3 id="Query">
+<h4 id="Query"></h4>
 
-<code>Method Query : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Query : [String](Class-monkey.lang.String) ()</code>
 
 Returns the query part of the url.
 
-<h3 id="Scheme">
+<h4 id="Scheme"></h4>
 
-<code>Method Scheme : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Scheme : [String](Class-monkey.lang.String) ()</code>
 
 Returns the scheme part of the url.
 
-<h3 id="Username">
+<h4 id="Username"></h4>
 
-<code>Method Username : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Username : [String](Class-monkey.lang.String) ()</code>
 
 Returns the username part of the url.
 
 ## Method Documentation
 
-<h3 id="Set">
+<h4 id="Set"></h4>
 
-<code>Method Set : [Void](Return-type-Void) ( url:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method Set : [Void](Return-type-Void) ( url:[String](Class-monkey.lang.String) )</code>
 
 Changes the url.
 
 If the url does not contain a scheme or port, the appropriate default scheme and/or port value provided to the constructor is used.
 
-<h3 id="ToString">
+<h4 id="ToString"></h4>
 
-<code>Method ToString : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method ToString : [String](Class-monkey.lang.String) ()</code>
 
 Returns the url as a string.

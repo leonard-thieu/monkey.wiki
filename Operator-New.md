@@ -16,7 +16,7 @@ See the Classes section of the monkey language reference for more details on the
 
 ## See also
 
-- [Classes](Monkey-language-reference)
+- [Classes](Monkey-language-reference#classes)
 
 ## Examples
 

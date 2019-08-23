@@ -10,7 +10,7 @@ Mod performs the modulo operation on two numeric values, dividing a numerator (o
 
 ## See also
 
-- [Expressions](Monkey-language-reference)
+- [Expressions](Monkey-language-reference#expressions)
 
 ## Example
 

@@ -17,16 +17,14 @@ A simple structure that contains info on the various fullscreen display modes av
 
 ## Property Documentation
 
-<h3 id="Height">
+<h4 id="Height"></h4>
 
-<code>Method Height : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Height : [Int](Type-Int) ()</code>
 
 Returns the height of the display mode.
 
-<h3 id="Width">
+<h4 id="Width"></h4>
 
-<code>Method Width : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Width : [Int](Type-Int) ()</code>
 
 Returns the width of the display mode.

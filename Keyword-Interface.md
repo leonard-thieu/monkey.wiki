@@ -17,7 +17,7 @@ Please see the Interfaces section of the monkey language reference for more info
 - [End](Keyword-End)
 - [Class](Keyword-Class)
 - [Implements](Keyword-Implements)
-- [Interfaces](Monkey-language-reference)
+- [Interfaces](Monkey-language-reference#interfaces)
 
 ## Examples
 

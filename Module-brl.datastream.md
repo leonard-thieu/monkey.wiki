@@ -13,4 +13,4 @@ A datastream allows you to read and write data to and from a databuffer in a str
 
 A datastream allows you to read and write data to and from a databuffer in a stream-like way.
 
-Please see the [DataStream](#DataStream) class for more information on datastreams.
+Please see the [DataStream](Class-brl.datastream.DataStream) class for more information on datastreams.

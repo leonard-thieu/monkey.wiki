@@ -18,7 +18,7 @@ Note that Return can be omitted completely in non-Strict mode; a default zero or
 
 - [Function](Keyword-Function)
 - [Method](Keyword-Method)
-- [Functions](Monkey-language-reference)
+- [Functions](Monkey-language-reference#functions)
 
 ## Examples
 

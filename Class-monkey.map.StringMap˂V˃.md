@@ -18,18 +18,16 @@ A StringMap is a convenience class for mapping strings to values.
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ()</code>
-</h3>
+#### <code>Method New ()</code>
 
 Create a new empty StringMap.
 
 ## Method Documentation
 
-<h3 id="Compare">
+<h4 id="Compare"></h4>
 
-<code>Method Compare : [Int](Type-Int) ( lhs:[String](Class-monkey.lang.String), rhs:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method Compare : [Int](Type-Int) ( lhs:[String](Class-monkey.lang.String), rhs:[String](Class-monkey.lang.String) )</code>
 
-Implements the [Map.Compare](#Map.Compare) method.
+Implements the [Compare](Class-monkey.map.Map˂K,V˃#Compare) method.

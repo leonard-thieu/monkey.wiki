@@ -28,5 +28,5 @@ The opengl modules also provide a LoadImageData helper function for loading raw 
 
 ### See also
 
-- [opengl.gles11](#opengl.gles11)
-- [opengl.gles20](#opengl.gles20)
+- [opengl.gles11](Module-opengl.gles11)
+- [opengl.gles20](Module-opengl.gles20)

@@ -12,7 +12,7 @@ The Self keyword provides a way for a method to access the object it belongs to.
 
 - [Super](Keyword-Super)
 - [Method](Keyword-Method)
-- [Methods](Monkey-language-reference)
+- [Methods](Monkey-language-reference#methods)
 
 ## Examples
 

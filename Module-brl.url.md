@@ -12,4 +12,4 @@ The format of a url is:
 
 scheme://username:password\@domain:port/path?query#fragment
 
-Please see the [Url](#Url) class for more information.
+Please see the [Url](Class-brl.url.Url) class for more information.

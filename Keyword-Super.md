@@ -13,7 +13,7 @@ The Super keyword allows a method within an extended class to call a 'super clas
 - [Self](Keyword-Self)
 - [Extends](Keyword-Extends)
 - [Method](Keyword-Method)
-- [Methods](Monkey-language-reference)
+- [Methods](Monkey-language-reference#methods)
 
 ## Examples
 

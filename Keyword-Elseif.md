@@ -17,7 +17,7 @@ Where the initial expression in a conditional block proves False, Elseif (or, op
 - [If](Keyword-If)
 - [Else](Keyword-Else)
 - [Endif](Keyword-Endif)
-- [Statements](Monkey-language-reference)
+- [Statements](Monkey-language-reference#statements)
 
 ## Examples
 

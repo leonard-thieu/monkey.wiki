@@ -58,53 +58,47 @@ Finally, when designing for low performance hardware it's a good idea to try and
 
 ## Function Documentation
 
-<h3 id="ChannelState">
+<h4 id="ChannelState"></h4>
 
-<code>Function ChannelState : [Int](Type-Int) ( channel:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function ChannelState : [Int](Type-Int) ( channel:[Int](Type-Int) )</code>
 
 Returns the state of the specified audio channel: 0 if the channel is currently stopped, 1 if the channel is currently playing, 2 if the channel is currently paused or -1 if the channel state cannot be determined.
 
 Note: This function currently returns -1 on the android target.
 
-<h3 id="LoadSound">
+<h4 id="LoadSound"></h4>
 
-<code>Function LoadSound : [Sound](Class-mojo.audio.Sound) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function LoadSound : [Sound](Class-mojo.audio.Sound) ( path:[String](Class-monkey.lang.String) )</code>
 
 Loads a sound from the specified path and returns it.
 
 #### See also
 
-- [Sound](#Sound)
-- [Resource paths](#Resource paths)
-- [File formats](#File formats)
+- [Sound](Class-mojo.audio.Sound)
+- [Resource paths](Resource-paths-in-monkey)
+- [File formats](Supported-file-formats)
 
-<h3 id="MusicState">
+<h4 id="MusicState"></h4>
 
-<code>Function MusicState : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Function MusicState : [Int](Type-Int) ()</code>
 
 Returns 1 if music is currently playing, 0 if music is currently not playing or -1 if music state cannot be determined.
 
-<h3 id="PauseChannel">
+<h4 id="PauseChannel"></h4>
 
-<code>Function PauseChannel : [Int](Type-Int) ( channel:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function PauseChannel : [Int](Type-Int) ( channel:[Int](Type-Int) )</code>
 
 Pauses the specified audio channel. Has no effect if the audio channel is already paused or stopped.
 
-<h3 id="PauseMusic">
+<h4 id="PauseMusic"></h4>
 
-<code>Function PauseMusic : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Function PauseMusic : [Int](Type-Int) ()</code>
 
 Pauses music playback. Has no effect if music is not currently playing.
 
-<h3 id="PlayMusic">
+<h4 id="PlayMusic"></h4>
 
-<code>Function PlayMusic : [Int](Type-Int) ( path:[String](Class-monkey.lang.String), flags:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function PlayMusic : [Int](Type-Int) ( path:[String](Class-monkey.lang.String), flags:[Int](Type-Int) )</code>
 
 Plays an audio file through the internal music channel, using audio streaming if possible.
 
@@ -114,45 +108,40 @@ flags should be 1 to loop the music, 0 to play it just once.
 
 #### See also
 
-- [Resource paths](#Resource paths)
-- [File formats](#File formats)
+- [Resource paths](Resource-paths-in-monkey)
+- [File formats](Supported-file-formats)
 
-<h3 id="PlaySound">
+<h4 id="PlaySound"></h4>
 
-<code>Function PlaySound : [Int](Type-Int) ( sound:[Sound](Class-mojo.audio.Sound), channel:[Int](Type-Int), flags:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function PlaySound : [Int](Type-Int) ( sound:[Sound](Class-mojo.audio.Sound), channel:[Int](Type-Int), flags:[Int](Type-Int) )</code>
 
 Plays a sound through the specified channel.
 
 **flags** should be 1 to loop the sound, 0 to play it just once.
 
-<h3 id="ResumeChannel">
+<h4 id="ResumeChannel"></h4>
 
-<code>Function ResumeChannel : [Int](Type-Int) ( channel:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function ResumeChannel : [Int](Type-Int) ( channel:[Int](Type-Int) )</code>
 
 Resumes the specified audio channel. Has no effect if the audio channel is not currently paused.
 
-<h3 id="ResumeMusic">
+<h4 id="ResumeMusic"></h4>
 
-<code>Function ResumeMusic : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Function ResumeMusic : [Int](Type-Int) ()</code>
 
 Resumes music playback. Has no effect if music is not currently paused.
 
-<h3 id="SetChannelPan">
+<h4 id="SetChannelPan"></h4>
 
-<code>Function SetChannelPan : [Int](Type-Int) ( channel:[Int](Type-Int), pan:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function SetChannelPan : [Int](Type-Int) ( channel:[Int](Type-Int), pan:[Float](Type-Float) )</code>
 
 Sets the pan of the specified audio channel.
 
 **pan** should be in the range -1 (full left) to +1 (full right).
 
-<h3 id="SetChannelRate">
+<h4 id="SetChannelRate"></h4>
 
-<code>Function SetChannelRate : [Int](Type-Int) ( channel:[Int](Type-Int), rate:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function SetChannelRate : [Int](Type-Int) ( channel:[Int](Type-Int), rate:[Float](Type-Float) )</code>
 
 Sets the playback rate of the specified audio channel.
 
@@ -160,19 +149,17 @@ This will affect the pitch of the sound being played.
 
 **rate** should be in the 0.5 (an octave lower) to 2 (an octave higher).
 
-<h3 id="SetChannelVolume">
+<h4 id="SetChannelVolume"></h4>
 
-<code>Function SetChannelVolume : [Int](Type-Int) ( channel:[Int](Type-Int), volume:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function SetChannelVolume : [Int](Type-Int) ( channel:[Int](Type-Int), volume:[Float](Type-Float) )</code>
 
 Sets the volume of the specified audio channel.
 
 **volume** should be in the range 0 (silence) to 1 (full volume).
 
-<h3 id="SetMusicVolume">
+<h4 id="SetMusicVolume"></h4>
 
-<code>Function SetMusicVolume : [Int](Type-Int) ( volume:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function SetMusicVolume : [Int](Type-Int) ( volume:[Float](Type-Float) )</code>
 
 Sets the music volume.
 
@@ -182,16 +169,14 @@ Whether or not music is playing, this will set the volume to be used the next ti
 
 **volume** should be in the range 0 (silence) to 1 (full volume).
 
-<h3 id="StopChannel">
+<h4 id="StopChannel"></h4>
 
-<code>Function StopChannel : [Int](Type-Int) ( channel:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function StopChannel : [Int](Type-Int) ( channel:[Int](Type-Int) )</code>
 
 Stops the specified audio channel.
 
-<h3 id="StopMusic">
+<h4 id="StopMusic"></h4>
 
-<code>Function StopMusic : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Function StopMusic : [Int](Type-Int) ()</code>
 
 Stops any music currently playing.

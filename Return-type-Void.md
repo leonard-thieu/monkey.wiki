@@ -13,7 +13,7 @@ The Void return type is only required in Strict mode where no value is being ret
 - [String](Class-monkey.lang.String)
 - [Bool](Type-Bool)
 - [Strict](Directive-Strict)
-- [Functions](Monkey-language-reference)
+- [Functions](Monkey-language-reference#functions)
 
 ## Examples
 

@@ -19,26 +19,23 @@
 
 ## Property Documentation
 
-<h3 id="IsRunning">
+<h4 id="IsRunning"></h4>
 
-<code>Method IsRunning : [Bool](Type-Bool) ()</code>
-</h3>
+#### <code>Method IsRunning : [Bool](Type-Bool) ()</code>
 
 Returns true is process is currently running.
 
 ## Method Documentation
 
-<h3 id="Kill">
+<h4 id="Kill"></h4>
 
-<code>Method Kill : [Void](Return-type-Void) ( exitCode:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Kill : [Void](Return-type-Void) ( exitCode:[Int](Type-Int) )</code>
 
 Kills process.
 
-<h3 id="ReadStderr">
+<h4 id="ReadStderr"></h4>
 
-<code>Method ReadStderr : [Int](Type-Int) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method ReadStderr : [Int](Type-Int) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
 
 Reads bytes from process stderr into **buffer**.
 
@@ -48,10 +45,9 @@ If the process is running and no bytes are available to be read, this method wil
 
 If the process has finished and no bytes are available to be read, this method will return 0.
 
-<h3 id="ReadStdout">
+<h4 id="ReadStdout"></h4>
 
-<code>Method ReadStdout : [Int](Type-Int) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method ReadStdout : [Int](Type-Int) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
 
 Reads bytes from process stdout into **buffer**.
 
@@ -61,48 +57,42 @@ If the process is running and no bytes are available to be read, this method wil
 
 If the process has finished and no bytes are available to be read, this method will return 0.
 
-<h3 id="Start">
+<h4 id="Start"></h4>
 
-<code>Method Start : [Void](Return-type-Void) ( cmd:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method Start : [Void](Return-type-Void) ( cmd:[String](Class-monkey.lang.String) )</code>
 
 Starts process.
 
 Returns true if process started successfully.
 
-<h3 id="StderrAvail">
+<h4 id="StderrAvail"></h4>
 
-<code>Method StderrAvail : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method StderrAvail : [Int](Type-Int) ()</code>
 
 Returns the number of bytes available to be read from process stderr.
 
-<h3 id="StdoutAvail">
+<h4 id="StdoutAvail"></h4>
 
-<code>Method StdoutAvail : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method StdoutAvail : [Int](Type-Int) ()</code>
 
 Returns the number of bytes available to be read from process stdout.
 
-<h3 id="Wait">
+<h4 id="Wait"></h4>
 
-<code>Method Wait : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Wait : [Int](Type-Int) ()</code>
 
 Waits for process to finish and returns process exit code.
 
-<h3 id="WriteStdin">
+<h4 id="WriteStdin"></h4>
 
-<code>Method WriteStdin : [Int](Type-Int) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method WriteStdin : [Int](Type-Int) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
 
 Writes bytes from **buffer** to process stdin.
 
 ## Function Documentation
 
-<h3 id="Execute">
+<h4 id="Execute"></h4>
 
-<code>Function Execute : [String](Class-monkey.lang.String) ( cmd:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function Execute : [String](Class-monkey.lang.String) ( cmd:[String](Class-monkey.lang.String) )</code>
 
 Runs a process, waits for it to finish, and returns the process stdout output.

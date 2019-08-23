@@ -12,7 +12,7 @@ End
 
 In which, with the HTML5 target selected, we verify we are able to create and view our monkey developments.
 
-To learn more about the Main entry point of a program make sure you read the Programs and Declarations section of the [Language reference](Monkey-language-reference).
+To learn more about the Main entry point of a program make sure you read the Programs and Declarations section of the [Language reference](Monkey-language-reference#programs-and-declarations).
 
 ## Game App
 

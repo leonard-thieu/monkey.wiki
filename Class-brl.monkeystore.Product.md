@@ -8,38 +8,33 @@
 
 ## Property Documentation
 
-<h3 id="Description">
+<h4 id="Description"></h4>
 
-<code>Method Description : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Description : [String](Class-monkey.lang.String) ()</code>
 
 The product description.
 
-<h3 id="Identifier">
+<h4 id="Identifier"></h4>
 
-<code>Method Identifier : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Identifier : [String](Class-monkey.lang.String) ()</code>
 
 The iTunes connect or GooglePlay product identifier.
 
-<h3 id="Price">
+<h4 id="Price"></h4>
 
-<code>Method Price : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Price : [String](Class-monkey.lang.String) ()</code>
 
 The localized product price.
 
-<h3 id="Title">
+<h4 id="Title"></h4>
 
-<code>Method Title : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Title : [String](Class-monkey.lang.String) ()</code>
 
 The product title.
 
-<h3 id="Type">
+<h4 id="Type"></h4>
 
-<code>Method Type : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Type : [Int](Type-Int) ()</code>
 
 Product type, one of:
 

@@ -26,4 +26,4 @@ The Exit keyword can be used to 'jump out' of the loop, continuing execution aft
 - [Forever](Keyword-Forever)
 - [Exit](Keyword-Exit)
 - [While](Keyword-While)
-- [Statements](Monkey-language-reference)
+- [Statements](Monkey-language-reference#statements)

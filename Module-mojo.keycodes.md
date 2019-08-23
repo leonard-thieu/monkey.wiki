@@ -4,4 +4,4 @@ The keycodes module contains keyboard and input related constants.
 
 The keycodes module contains keyboard and input related constants.
 
-See the [Key codes](#Key codes) page for a list of all constants defined in this module.
+See the [Key codes](Key-codes) page for a list of all constants defined in this module.

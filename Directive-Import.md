@@ -17,7 +17,7 @@ Monkey also supports cyclic imports, whereby modules can import each other, gain
 ## See also
 
 - [Strict](Directive-Strict)
-- [Modules](Monkey-language-reference)
+- [Modules](Monkey-language-reference#modules)
 
 ## Examples
 

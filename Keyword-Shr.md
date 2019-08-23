@@ -14,7 +14,7 @@ Note that Shr is a signed operator, which means that results will never be less 
 
 ## See also
 
-- [Expressions](Monkey-language-reference)
+- [Expressions](Monkey-language-reference#expressions)
 
 ## Examples
 

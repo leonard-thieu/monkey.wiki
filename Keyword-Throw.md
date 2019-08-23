@@ -14,4 +14,4 @@ Throw is used when an exception needs to be thrown in order to handle undesirabl
 - [Catch](Keyword-Catch)
 - [Throwable](Class-monkey.lang.Throwable)
 - [End](Keyword-End)
-- [Exceptions](Monkey-language-reference)
+- [Exceptions](Monkey-language-reference#exceptions)

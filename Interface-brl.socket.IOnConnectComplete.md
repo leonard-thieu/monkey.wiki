@@ -4,10 +4,9 @@
 
 ## Method Documentation
 
-<h3 id="OnConnectComplete">
+<h4 id="OnConnectComplete"></h4>
 
-<code>Method OnConnectComplete : [Void](Return-type-Void) ( connected:[Bool](Type-Bool), source:[Socket](Class-brl.socket.Socket) )</code>
-</h3>
+#### <code>Method OnConnectComplete : [Void](Return-type-Void) ( connected:[Bool](Type-Bool), source:[Socket](Class-brl.socket.Socket) )</code>
 
 This method is called when a asynchronous socket connect operation completes.
 
@@ -15,4 +14,4 @@ This method is called when a asynchronous socket connect operation completes.
 
 #### See also
 
-- [Socket.ConnectAsync](#Socket.ConnectAsync)
+- [ConnectAsync](Class-brl.socket.Socket#ConnectAsync)

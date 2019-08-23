@@ -20,60 +20,52 @@ The FloatObject box class can be used to encapsulate a float value inside an obj
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ()</code>
-</h3>
+#### <code>Method New ()</code>
 
 Creates a new FloatObject with the value 0.0
 
-<h3 id="New(2)">
+<h4 id="New(2)"></h4>
 
-<code>Method New ( value:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method New ( value:[Int](Type-Int) )</code>
 
 Creates a new FloatObject with the given int value converted to a float.
 
-<h3 id="New(3)">
+<h4 id="New(3)"></h4>
 
-<code>Method New ( value:[Float](Type-Float) )</code>
-</h3>
+#### <code>Method New ( value:[Float](Type-Float) )</code>
 
 Creates a new FloatObject with the given float value.
 
 ## Method Documentation
 
-<h3 id="Compare">
+<h4 id="Compare"></h4>
 
-<code>Method Compare : [Int](Type-Int) ( box:[FloatObject](Class-monkey.boxes.FloatObject) )</code>
-</h3>
+#### <code>Method Compare : [Int](Type-Int) ( box:[FloatObject](Class-monkey.boxes.FloatObject) )</code>
 
 Compares FloatObjects. Returns a value \<0 if this float value is less than **box**, a value \>0 if this float value is greater than **box**, or 0 if both float values are equal.
 
-<h3 id="Equals">
+<h4 id="Equals"></h4>
 
-<code>Method Equals : [Bool](Type-Bool) ( box:[FloatObject](Class-monkey.boxes.FloatObject) )</code>
-</h3>
+#### <code>Method Equals : [Bool](Type-Bool) ( box:[FloatObject](Class-monkey.boxes.FloatObject) )</code>
 
 Tests FloatObjects for equality. Returns true if the values are equal, else false.
 
-<h3 id="ToFloat">
+<h4 id="ToFloat"></h4>
 
-<code>Method ToFloat : [Float](Type-Float) ()</code>
-</h3>
+#### <code>Method ToFloat : [Float](Type-Float) ()</code>
 
 Returns the float value contained in the FloatObject.
 
-<h3 id="ToInt">
+<h4 id="ToInt"></h4>
 
-<code>Method ToInt : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method ToInt : [Int](Type-Int) ()</code>
 
 Returns the float value contained in the FloatObject converted to an int.
 
-<h3 id="ToString">
+<h4 id="ToString"></h4>
 
-<code>Method ToString : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method ToString : [String](Class-monkey.lang.String) ()</code>
 
 Returns the float value contained in the FloatObject converted to a string.

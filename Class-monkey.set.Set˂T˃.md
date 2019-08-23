@@ -8,7 +8,7 @@ A set is a container style object that provides a mechanism for keeping track of
 
 ## Constructors
 
-- <code>[New](#New) ( map:[Map](Class-monkey.map.Map) )</code>
+- <code>[New](#New) ( map:[Map](Class-monkey.map.Map˂K,V˃) )</code>
 
 ## Methods
 
@@ -32,62 +32,54 @@ Classes that extend Set\<T> must invoke Super.New with an instance of a map obje
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ( map:[Map](Class-monkey.map.Map) )</code>
-</h3>
+#### <code>Method New ( map:[Map](Class-monkey.map.Map˂K,V˃) )</code>
 
 Extending classes should invoke this method with a valid map object to be used to implement the set.
 
 ## Method Documentation
 
-<h3 id="Clear">
+<h4 id="Clear"></h4>
 
-<code>Method Clear : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Clear : [Int](Type-Int) ()</code>
 
 Removes all items from the set.
 
-<h3 id="Contains">
+<h4 id="Contains"></h4>
 
-<code>Method Contains : [Bool](Type-Bool) ( value:T )</code>
-</h3>
+#### <code>Method Contains : [Bool](Type-Bool) ( value:T )</code>
 
 Return True if the specified value is contained in the set, else False.
 
-<h3 id="Count">
+<h4 id="Count"></h4>
 
-<code>Method Count : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Count : [Int](Type-Int) ()</code>
 
 Counts and returns the number of objects in the set.
 
 Note that this method takes O(N) time - that is, it must visit each object in the set.
 
-<h3 id="Insert">
+<h4 id="Insert"></h4>
 
-<code>Method Insert : [Int](Type-Int) ( value:T )</code>
-</h3>
+#### <code>Method Insert : [Int](Type-Int) ( value:T )</code>
 
 Inserts value into the set.
 
-<h3 id="IsEmpty">
+<h4 id="IsEmpty"></h4>
 
-<code>Method IsEmpty : [Bool](Type-Bool) ()</code>
-</h3>
+#### <code>Method IsEmpty : [Bool](Type-Bool) ()</code>
 
 Returns True if the set is empty, ie: contains no items, else False.
 
-<h3 id="ObjectEnumerator">
+<h4 id="ObjectEnumerator"></h4>
 
-<code>Method ObjectEnumerator : [Object](Class-monkey.lang.Object) ()</code>
-</h3>
+#### <code>Method ObjectEnumerator : [Object](Class-monkey.lang.Object) ()</code>
 
 Returns an enumerator object that allows sets to be used with For Eachin loops.
 
-<h3 id="Remove">
+<h4 id="Remove"></h4>
 
-<code>Method Remove : [Int](Type-Int) ( value:T )</code>
-</h3>
+#### <code>Method Remove : [Int](Type-Int) ( value:T )</code>
 
 Removes value from the set.

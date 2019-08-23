@@ -20,16 +20,14 @@ Common base class for stream exceptions.
 
 ## Method Documentation
 
-<h3 id="GetStream">
+<h4 id="GetStream"></h4>
 
-<code>Method GetStream : [Stream](Class-brl.stream.Stream) ()</code>
-</h3>
+#### <code>Method GetStream : [Stream](Class-brl.stream.Stream) ()</code>
 
 Returns the stream involved in the error.
 
-<h3 id="ToString">
+<h4 id="ToString"></h4>
 
-<code>Method ToString : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method ToString : [String](Class-monkey.lang.String) ()</code>
 
 Returns a message describing the error.

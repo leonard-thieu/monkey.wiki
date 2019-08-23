@@ -18,31 +18,26 @@
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ( value:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method New ( value:[String](Class-monkey.lang.String) )</code>
 
 ## Method Documentation
 
-<h3 id="FloatValue">
+<h4 id="FloatValue"></h4>
 
-<code>Method FloatValue : [Float](Type-Float) ()</code>
-</h3>
+#### <code>Method FloatValue : [Float](Type-Float) ()</code>
 
-<h3 id="IntValue">
+<h4 id="IntValue"></h4>
 
-<code>Method IntValue : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method IntValue : [Int](Type-Int) ()</code>
 
-<h3 id="ToJson">
+<h4 id="ToJson"></h4>
 
-<code>Method ToJson : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method ToJson : [String](Class-monkey.lang.String) ()</code>
 
 ## Function Documentation
 
-<h3 id="Instance">
+<h4 id="Instance"></h4>
 
-<code>Function Instance : [JsonNumber](Class-brl.json.JsonNumber) ( value:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function Instance : [JsonNumber](Class-brl.json.JsonNumber) ( value:[String](Class-monkey.lang.String) )</code>

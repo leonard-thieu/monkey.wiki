@@ -16,7 +16,7 @@ Note that a range of comma-separated values can be handled in a single Case stat
 
 - [Select](Keyword-Select)
 - [Default](Keyword-Default)
-- [Statements](Monkey-language-reference)
+- [Statements](Monkey-language-reference#statements)
 
 ## Examples
 

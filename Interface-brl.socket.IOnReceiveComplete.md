@@ -4,10 +4,9 @@
 
 ## Method Documentation
 
-<h3 id="OnReceiveComplete">
+<h4 id="OnReceiveComplete"></h4>
 
-<code>Method OnReceiveComplete : [Void](Return-type-Void) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), source:[Socket](Class-brl.socket.Socket) )</code>
-</h3>
+#### <code>Method OnReceiveComplete : [Void](Return-type-Void) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), source:[Socket](Class-brl.socket.Socket) )</code>
 
 This method is called when an asynchronous socket Receive or ReceiveAll operation completes.
 
@@ -15,5 +14,5 @@ This method is called when an asynchronous socket Receive or ReceiveAll operatio
 
 #### See also
 
-- [Socket.ReceiveAsync](#Socket.ReceiveAsync)
-- [Socket.ReceiveAllAsync](#Socket.ReceiveAllAsync)
+- [ReceiveAsync](Class-brl.socket.Socket#ReceiveAsync)
+- [ReceiveAllAsync](Class-brl.socket.Socket#ReceiveAllAsync)

@@ -11,4 +11,4 @@ Streams are used to read or write data in a sequential manner.
 
 Streams are used to read or write data in a sequential manner.
 
-Please refer to the [Stream](#Stream) class for more information on using streams.
+Please refer to the [Stream](Class-brl.stream.Stream) class for more information on using streams.

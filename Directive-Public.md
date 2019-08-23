@@ -13,7 +13,7 @@ If the Public directive is used in the main body of a module, all subsequent dec
 ## See also
 
 - [Private](Directive-Private)
-- [Visibility](Monkey-language-reference)
+- [Visibility](Monkey-language-reference#public-and-private)
 
 ## Examples
 

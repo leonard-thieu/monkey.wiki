@@ -90,17 +90,15 @@ End
 ```
 ## Method Documentation
 
-<h3 id="GameCenterAvail">
+<h4 id="GameCenterAvail"></h4>
 
-<code>Method GameCenterAvail : [Bool](Type-Bool) ()</code>
-</h3>
+#### <code>Method GameCenterAvail : [Bool](Type-Bool) ()</code>
 
 Returns true if Game Center support is available.
 
-<h3 id="GameCenterState">
+<h4 id="GameCenterState"></h4>
 
-<code>Method GameCenterState : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method GameCenterState : [Int](Type-Int) ()</code>
 
 Returns one of the following values:
 
@@ -113,46 +111,41 @@ Returns one of the following values:
 |  3 | A leaderboard is currently showing |
 |  4 | Game achievements are currently showing |
 
-<h3 id="ReportAchievement">
+<h4 id="ReportAchievement"></h4>
 
-<code>Method ReportAchievement : [Void](Return-type-Void) ( percentComplete:[Float](Type-Float), achievement_ID:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method ReportAchievement : [Void](Return-type-Void) ( percentComplete:[Float](Type-Float), achievement_ID:[String](Class-monkey.lang.String) )</code>
 
 Report an achievement to Game Center.
 
 The **achievement_ID** parameter should match the achievement ID specified in iTunes connect when the achievement was created.
 
-<h3 id="ReportScore">
+<h4 id="ReportScore"></h4>
 
-<code>Method ReportScore : [Void](Return-type-Void) ( value:[Int](Type-Int), leaderboard_ID:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method ReportScore : [Void](Return-type-Void) ( value:[Int](Type-Int), leaderboard_ID:[String](Class-monkey.lang.String) )</code>
 
 Report a score to Game Center.
 
 The **leaderboard_ID** parameter should match the leaderboard ID specified in iTunes connect when the leaderboard was created.
 
-<h3 id="ShowAchievments">
+<h4 id="ShowAchievments"></h4>
 
-<code>Method ShowAchievments : [Void](Return-type-Void) ()</code>
-</h3>
+#### <code>Method ShowAchievments : [Void](Return-type-Void) ()</code>
 
 Shows game achievements.
 
 While game achievements are showing your game will continue to update (OnUpdate will continue to be called), however [GameCenterState](#GameCenterState) will return 4.
 
-<h3 id="ShowLeaderboard">
+<h4 id="ShowLeaderboard"></h4>
 
-<code>Method ShowLeaderboard : [Void](Return-type-Void) ( leaderboard_ID:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method ShowLeaderboard : [Void](Return-type-Void) ( leaderboard_ID:[String](Class-monkey.lang.String) )</code>
 
 Shows the leaderboard with the given id.
 
 While a leaderboard is showing your game will continue to update (OnUpdate will continue to be called), however [GameCenterState](#GameCenterState) will return 3.
 
-<h3 id="StartGameCenter">
+<h4 id="StartGameCenter"></h4>
 
-<code>Method StartGameCenter : [Void](Return-type-Void) ()</code>
-</h3>
+#### <code>Method StartGameCenter : [Void](Return-type-Void) ()</code>
 
 Starts Game Center.
 
@@ -160,9 +153,8 @@ Once started, you should wait until [GameCenterState](#GameCenterState) returns 
 
 ## Function Documentation
 
-<h3 id="GetGameCenter">
+<h4 id="GetGameCenter"></h4>
 
-<code>Function GetGameCenter : [GameCenter](Class-brl.gamecenter.GameCenter) ()</code>
-</h3>
+#### <code>Function GetGameCenter : [GameCenter](Class-brl.gamecenter.GameCenter) ()</code>
 
 Gets the global GameCenter object.

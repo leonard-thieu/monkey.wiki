@@ -19,7 +19,7 @@ Else can also be used in the single-line variant of If; the expression to be tes
 - [If](Keyword-If)
 - [Elseif](Keyword-Elseif)
 - [Endif](Keyword-Endif)
-- [Statements](Monkey-language-reference)
+- [Statements](Monkey-language-reference#statements)
 
 ## Examples
 

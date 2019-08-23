@@ -4,11 +4,10 @@
 
 ## Method Documentation
 
-<h3 id="UpdateAsyncEvents">
+<h4 id="UpdateAsyncEvents"></h4>
 
-<code>Method UpdateAsyncEvents : [Void](Return-type-Void) ()</code>
-</h3>
+#### <code>Method UpdateAsyncEvents : [Void](Return-type-Void) ()</code>
 
-This method is called by the global [UpdateAsyncEvents](#Modules/brl.asyncevent#UpdateAsyncEvents) function for each event source that has been added to the global list of event sources.
+This method is called by the global [UpdateAsyncEvents](Module-brl.asyncevent#UpdateAsyncEvents) function for each event source that has been added to the global list of event sources.
 
 You should not normally call this method directly.

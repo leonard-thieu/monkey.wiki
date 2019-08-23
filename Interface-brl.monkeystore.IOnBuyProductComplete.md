@@ -4,16 +4,16 @@
 
 ## Method Documentation
 
-<h3 id="OnBuyProductComplete">
+<h4 id="OnBuyProductComplete"></h4>
 
-<code>Method OnBuyProductComplete : [Void](Return-type-Void) ( result:[Int](Type-Int), product:[Product](Class-brl.monkeystore.Product) )</code>
-</h3>
+#### <code>Method OnBuyProductComplete : [Void](Return-type-Void) ( result:[Int](Type-Int), product:[Product](Class-brl.monkeystore.Product) )</code>
 
-Called when a [MonkeyStore.BuyProductAsync](#MonkeyStore.BuyProductAsync) operation completes.
+Called when a [BuyProductAsync](Class-brl.monkeystore.MonkeyStore#BuyProductAsync) operation completes.
 
 **result** will be one of:
 
-| Result | Description
-| -1 | Fatal error
-| 0 | Success
-| 1 | Cancelled by user
+| Result | Description |
+| --- | --- |
+| -1 | Fatal error |
+| 0 | Success |
+| 1 | Cancelled by user |

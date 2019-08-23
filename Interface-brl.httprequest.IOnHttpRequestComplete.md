@@ -4,10 +4,9 @@
 
 ## Method Documentation
 
-<h3 id="OnHttpRequestComplete">
+<h4 id="OnHttpRequestComplete"></h4>
 
-<code>Method OnHttpRequestComplete : [Void](Return-type-Void) ( request:[HttpRequest](Class-brl.httprequest.HttpRequest) )</code>
-</h3>
+#### <code>Method OnHttpRequestComplete : [Void](Return-type-Void) ( request:[HttpRequest](Class-brl.httprequest.HttpRequest) )</code>
 
 Called when an http request completes.
 

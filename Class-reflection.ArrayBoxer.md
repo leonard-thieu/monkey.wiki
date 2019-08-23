@@ -15,16 +15,14 @@ Box objects are also returned by the GetValue methods of ConstInfo, FieldInfo an
 
 ## Function Documentation
 
-<h3 id="Box">
+<h4 id="Box"></h4>
 
-<code>Function Box : [Object](Class-monkey.lang.Object) ( value:T )</code>
-</h3>
+#### <code>Function Box : [Object](Class-monkey.lang.Object) ( value:T )</code>
 
 Box an array.
 
-<h3 id="Unbox">
+<h4 id="Unbox"></h4>
 
-<code>Function Unbox : T[] ( box:[Object](Class-monkey.lang.Object) )</code>
-</h3>
+#### <code>Function Unbox : T[] ( box:[Object](Class-monkey.lang.Object) )</code>
 
 Unbox an array.

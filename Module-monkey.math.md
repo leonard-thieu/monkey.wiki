@@ -45,216 +45,186 @@ The math module provides math related constants and functions.
 
 ## Function Documentation
 
-<h3 id="ACos">
+<h4 id="ACos"></h4>
 
-<code>Function ACos : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function ACos : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the arc cosine of **x**, in degrees.
 
-<h3 id="ACosr">
+<h4 id="ACosr"></h4>
 
-<code>Function ACosr : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function ACosr : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the arc cosine of **x**, in radians.
 
-<h3 id="ASin">
+<h4 id="ASin"></h4>
 
-<code>Function ASin : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function ASin : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the arc sine of **x**, in degrees.
 
-<h3 id="ASinr">
+<h4 id="ASinr"></h4>
 
-<code>Function ASinr : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function ASinr : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the arc sine of **x**, in radians.
 
-<h3 id="ATan">
+<h4 id="ATan"></h4>
 
-<code>Function ATan : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function ATan : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the arc tangent of **x**, in degrees.
 
-<h3 id="ATan2">
+<h4 id="ATan2"></h4>
 
-<code>Function ATan2 : [Float](Type-Float) ( x:[Float](Type-Float), y:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function ATan2 : [Float](Type-Float) ( x:[Float](Type-Float), y:[Float](Type-Float) )</code>
 
 Returns the arc tangent of **x** / **y**, in degrees.
 
 The function uses the signs of **x** and **y** to compute the correct quadrant for the result.
 
-<h3 id="ATan2r">
+<h4 id="ATan2r"></h4>
 
-<code>Function ATan2r : [Float](Type-Float) ( x:[Float](Type-Float), y:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function ATan2r : [Float](Type-Float) ( x:[Float](Type-Float), y:[Float](Type-Float) )</code>
 
 Returns the arc tangent of **x** / **y**, in radians.
 
 The function uses the signs of **x** and **y** to compute the correct quadrant for the result.
 
-<h3 id="ATanr">
+<h4 id="ATanr"></h4>
 
-<code>Function ATanr : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function ATanr : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the arc tangent of **x**, in radians.
 
-<h3 id="Abs">
+<h4 id="Abs"></h4>
 
-<code>Function Abs : [Int](Type-Int) ( x:[Int](Type-Int) )</code>
-</h3>
-
-Returns the absolute value of **x**, that is, +@x if **x**>=0 and -@x if **x**<0.
-
-<h3 id="Abs(2)">
-
-<code>Function Abs : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Abs : [Int](Type-Int) ( x:[Int](Type-Int) )</code>
 
 Returns the absolute value of **x**, that is, +@x if **x**>=0 and -@x if **x**<0.
 
-<h3 id="Ceil">
+<h4 id="Abs(2)"></h4>
 
-<code>Function Ceil : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Abs : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
+
+Returns the absolute value of **x**, that is, +@x if **x**>=0 and -@x if **x**<0.
+
+<h4 id="Ceil"></h4>
+
+#### <code>Function Ceil : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the smallest integral value that is not less than **x**.
 
-<h3 id="Clamp">
+<h4 id="Clamp"></h4>
 
-<code>Function Clamp : [Int](Type-Int) ( x:[Int](Type-Int), min:[Int](Type-Int), max:[Int](Type-Int) )</code>
-</h3>
-
-Clamps **x** to the range **min** through **max** inclusive.
-
-<h3 id="Clamp(2)">
-
-<code>Function Clamp : [Float](Type-Float) ( x:[Float](Type-Float), min:[Float](Type-Float), max:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Clamp : [Int](Type-Int) ( x:[Int](Type-Int), min:[Int](Type-Int), max:[Int](Type-Int) )</code>
 
 Clamps **x** to the range **min** through **max** inclusive.
 
-<h3 id="Cos">
+<h4 id="Clamp(2)"></h4>
 
-<code>Function Cos : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Clamp : [Float](Type-Float) ( x:[Float](Type-Float), min:[Float](Type-Float), max:[Float](Type-Float) )</code>
+
+Clamps **x** to the range **min** through **max** inclusive.
+
+<h4 id="Cos"></h4>
+
+#### <code>Function Cos : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the cosine of **x** degrees.
 
-<h3 id="Cosr">
+<h4 id="Cosr"></h4>
 
-<code>Function Cosr : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Cosr : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the cosine of **x** radians.
 
-<h3 id="Exp">
+<h4 id="Exp"></h4>
 
-<code>Function Exp : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Exp : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the base-e exponential function of **x**, which is the **e** number raised to the power **x**.
 
-<h3 id="Floor">
+<h4 id="Floor"></h4>
 
-<code>Function Floor : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Floor : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the largest integral value that is not greater than **x**.
 
-<h3 id="Log">
+<h4 id="Log"></h4>
 
-<code>Function Log : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Log : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the natural logarithm of **x**.
 
-<h3 id="Max">
+<h4 id="Max"></h4>
 
-<code>Function Max : [Int](Type-Int) ( x:[Int](Type-Int), y:[Int](Type-Int) )</code>
-</h3>
-
-Returns the maximum of **x** and **y**.
-
-<h3 id="Max(2)">
-
-<code>Function Max : [Float](Type-Float) ( x:[Float](Type-Float), y:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Max : [Int](Type-Int) ( x:[Int](Type-Int), y:[Int](Type-Int) )</code>
 
 Returns the maximum of **x** and **y**.
 
-<h3 id="Min">
+<h4 id="Max(2)"></h4>
 
-<code>Function Min : [Int](Type-Int) ( x:[Int](Type-Int), y:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function Max : [Float](Type-Float) ( x:[Float](Type-Float), y:[Float](Type-Float) )</code>
 
-Returns the minimum of **x** and **y**.
+Returns the maximum of **x** and **y**.
 
-<h3 id="Min(2)">
+<h4 id="Min"></h4>
 
-<code>Function Min : [Float](Type-Float) ( x:[Float](Type-Float), y:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Min : [Int](Type-Int) ( x:[Int](Type-Int), y:[Int](Type-Int) )</code>
 
 Returns the minimum of **x** and **y**.
 
-<h3 id="Pow">
+<h4 id="Min(2)"></h4>
 
-<code>Function Pow : [Float](Type-Float) ( x:[Float](Type-Float), y:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Min : [Float](Type-Float) ( x:[Float](Type-Float), y:[Float](Type-Float) )</code>
+
+Returns the minimum of **x** and **y**.
+
+<h4 id="Pow"></h4>
+
+#### <code>Function Pow : [Float](Type-Float) ( x:[Float](Type-Float), y:[Float](Type-Float) )</code>
 
 Returns **x** raised to the power **y**.
 
-<h3 id="Sgn">
+<h4 id="Sgn"></h4>
 
-<code>Function Sgn : [Int](Type-Int) ( x:[Int](Type-Int) )</code>
-</h3>
-
-Returns -1 if **x** is less than zero, +1 if **x** is greater than zero or 0 if **x** is equal to zero.
-
-<h3 id="Sgn(2)">
-
-<code>Function Sgn : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Sgn : [Int](Type-Int) ( x:[Int](Type-Int) )</code>
 
 Returns -1 if **x** is less than zero, +1 if **x** is greater than zero or 0 if **x** is equal to zero.
 
-<h3 id="Sin">
+<h4 id="Sgn(2)"></h4>
 
-<code>Function Sin : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Sgn : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
+
+Returns -1 if **x** is less than zero, +1 if **x** is greater than zero or 0 if **x** is equal to zero.
+
+<h4 id="Sin"></h4>
+
+#### <code>Function Sin : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the sine of **x** degrees.
 
-<h3 id="Sinr">
+<h4 id="Sinr"></h4>
 
-<code>Function Sinr : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Sinr : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the sine of **x** radians.
 
-<h3 id="Sqrt">
+<h4 id="Sqrt"></h4>
 
-<code>Function Sqrt : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Sqrt : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the square root of **x**.
 
-<h3 id="Tan">
+<h4 id="Tan"></h4>
 
-<code>Function Tan : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Tan : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the tangent of **x** degrees.
 
-<h3 id="Tanr">
+<h4 id="Tanr"></h4>
 
-<code>Function Tanr : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function Tanr : [Float](Type-Float) ( x:[Float](Type-Float) )</code>
 
 Returns the tangent of **x** radians.

@@ -38,7 +38,7 @@ Properties are usually declared in pairs with the same name:
 - [Method](Keyword-Method)
 - [Abstract](Keyword-Abstract)
 - [Final](Keyword-Final)
-- [Methods](Monkey-language-reference)
+- [Methods](Monkey-language-reference#methods)
 
 ## Examples
 

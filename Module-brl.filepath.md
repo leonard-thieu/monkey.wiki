@@ -14,37 +14,32 @@ The filepath module contains functions for manipulating file paths.
 
 ## Function Documentation
 
-<h3 id="ExtractDir">
+<h4 id="ExtractDir"></h4>
 
-<code>Function ExtractDir : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function ExtractDir : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
 
 Returns the directory part of a file path.
 
-<h3 id="ExtractExt">
+<h4 id="ExtractExt"></h4>
 
-<code>Function ExtractExt : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function ExtractExt : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
 
 Returns the file type extension part of a file system path.
 
-<h3 id="StripAll">
+<h4 id="StripAll"></h4>
 
-<code>Function StripAll : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function StripAll : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
 
 Removes both the directory and file type extension from a file path.
 
-<h3 id="StripDir">
+<h4 id="StripDir"></h4>
 
-<code>Function StripDir : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function StripDir : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
 
 Removes the directory from a file path.
 
-<h3 id="StripExt">
+<h4 id="StripExt"></h4>
 
-<code>Function StripExt : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function StripExt : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
 
 Removes the file type extension from a file path.

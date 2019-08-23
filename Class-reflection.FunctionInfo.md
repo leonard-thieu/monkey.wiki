@@ -17,39 +17,34 @@ FunctionInfo objects describe functions declared by your program.
 
 ## Property Documentation
 
-<h3 id="Attributes">
+<h4 id="Attributes"></h4>
 
-<code>Method Attributes : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Attributes : [Int](Type-Int) ()</code>
 
 Get function attributes.
 
-<h3 id="Name">
+<h4 id="Name"></h4>
 
-<code>Method Name : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Name : [String](Class-monkey.lang.String) ()</code>
 
 Get name of function.
 
-<h3 id="ParameterTypes">
+<h4 id="ParameterTypes"></h4>
 
-<code>Method ParameterTypes : ClassInfo[] ()</code>
-</h3>
+#### <code>Method ParameterTypes : ClassInfo[] ()</code>
 
 Get function parameter types.
 
-<h3 id="ReturnType">
+<h4 id="ReturnType"></h4>
 
-<code>Method ReturnType : [ClassInfo](Class-reflection.ClassInfo) ()</code>
-</h3>
+#### <code>Method ReturnType : [ClassInfo](Class-reflection.ClassInfo) ()</code>
 
 Get return type of function.
 
 ## Method Documentation
 
-<h3 id="Invoke">
+<h4 id="Invoke"></h4>
 
-<code>Method Invoke : [Object](Class-monkey.lang.Object) ( args:[Object](Class-monkey.lang.Object) )</code>
-</h3>
+#### <code>Method Invoke : [Object](Class-monkey.lang.Object) ( args:[Object](Class-monkey.lang.Object) )</code>
 
 Invoke function.

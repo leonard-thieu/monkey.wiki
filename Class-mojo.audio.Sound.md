@@ -2,22 +2,19 @@ Sound objects contain audio data preloaded from files.
 
 ## Methods
 
-- <code>[Discard](#Discard) : Int ()</code>
+- <code>[Discard](#Discard) : [Int](Type-Int) ()</code>
 
 ## Detailed Discussion
 
 Sound objects contain audio data preloaded from files.
 
-Sound objects can be created using the [LoadSound](LoadSound) function - please refer to the [mojo.audio](mojo.audio) module for more details.
+Sound objects can be created using the [LoadSound](Module-mojo.audio#LoadSound) function - please refer to the [mojo.audio](Module-mojo.audio) module for more details.
 
 ## Method Documentation
 
-<h4 id="Discard">
+<h4 id="Discard"></h4>
 
-```monkey
-Method Discard : Int ()
-```
-</h4>
+#### <code>Method Discard : [Int](Type-Int) ()</code>
 
 The Discard method frees up any low level resources being used by the sound.
 

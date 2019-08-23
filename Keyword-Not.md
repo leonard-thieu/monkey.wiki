@@ -18,7 +18,7 @@ Not is often used as a shorthand to check for False expression evaluation result
 
 - [And](Keyword-And)
 - [Or](Keyword-Or)
-- [Expressions](Monkey-language-reference)
+- [Expressions](Monkey-language-reference#expressions)
 
 ## Examples
 

@@ -18,18 +18,16 @@ An IntStack is a convenience class for dealing with stacks of ints.
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ()</code>
-</h3>
+#### <code>Method New ()</code>
 
 Creates a new empty IntStack.
 
 ## Method Documentation
 
-<h3 id="Compare">
+<h4 id="Compare"></h4>
 
-<code>Method Compare : [Int](Type-Int) ( lhs:[Int](Type-Int), rhs:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Compare : [Int](Type-Int) ( lhs:[Int](Type-Int), rhs:[Int](Type-Int) )</code>
 
-Implements the [Stack.Compare](#Stack.Compare) method, which allows IntStacks to be sorted using the [Sort](#Sort) method.
+Implements the [Compare](Class-monkey.stack.Stack˂T˃#Compare) method, which allows IntStacks to be sorted using the [Sort](Class-monkey.stack.Stack˂T˃#Sort) method.

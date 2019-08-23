@@ -16,18 +16,16 @@ Please see the Types section of the Monkey language reference for more informati
 
 ## Property Documentation
 
-<h3 id="Length">
+<h4 id="Length"></h4>
 
-<code>Method Length : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Length : [Int](Type-Int) ()</code>
 
 Returns the number of elements contained in the array.
 
 ## Method Documentation
 
-<h3 id="Resize">
+<h4 id="Resize"></h4>
 
-<code>Method Resize : [Void](Return-type-Void)[] ( newLength:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Resize : [Void](Return-type-Void)[] ( newLength:[Int](Type-Int) )</code>
 
 Returns a copy of this array, resized to newLength.

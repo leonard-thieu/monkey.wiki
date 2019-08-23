@@ -23,7 +23,7 @@ The examples below should help to clarify these cases.
 
 - [Class](Keyword-Class)
 - [Method](Keyword-Method)
-- [Classes](Monkey-language-reference)
+- [Classes](Monkey-language-reference#classes)
 
 ## Examples
 

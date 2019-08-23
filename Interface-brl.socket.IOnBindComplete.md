@@ -4,10 +4,9 @@
 
 ## Method Documentation
 
-<h3 id="OnBindComplete">
+<h4 id="OnBindComplete"></h4>
 
-<code>Method OnBindComplete : [Void](Return-type-Void) ( bound:[Bool](Type-Bool), source:[Socket](Class-brl.socket.Socket) )</code>
-</h3>
+#### <code>Method OnBindComplete : [Void](Return-type-Void) ( bound:[Bool](Type-Bool), source:[Socket](Class-brl.socket.Socket) )</code>
 
 This method is called when a asynchronous socket bind operation completes.
 
@@ -15,4 +14,4 @@ This method is called when a asynchronous socket bind operation completes.
 
 #### See also
 
-- [Socket.BindAsync](#Socket.BindAsync)
+- [BindAsync](Class-brl.socket.Socket#BindAsync)

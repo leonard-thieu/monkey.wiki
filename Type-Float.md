@@ -10,4 +10,4 @@ Please see the Types section of the monkey language reference for more informati
 
 ## See also
 
-- [Types](Monkey-language-reference)
+- [Types](Monkey-language-reference#types)

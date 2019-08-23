@@ -15,4 +15,4 @@ The MonkeyStore module allows apps to perform 'in app purchases' (IAP) on the an
 
 The MonkeyStore module allows apps to perform 'in app purchases' (IAP) on the android, ios and winrt/windows8.1 targets.
 
-Please see the [MonkeyStore](#MonkeyStore) class for more details.
+Please see the [MonkeyStore](Class-brl.monkeystore.MonkeyStore) class for more details.

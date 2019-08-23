@@ -15,7 +15,7 @@ See Select for more information on using Default.
 
 - [Select](Keyword-Select)
 - [Case](Keyword-Case)
-- [Statements](Monkey-language-reference)
+- [Statements](Monkey-language-reference#statements)
 
 ## Examples
 

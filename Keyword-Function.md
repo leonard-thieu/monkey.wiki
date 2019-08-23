@@ -15,8 +15,8 @@ Please see the Functions section of the monkey language reference for more infor
 ## See also
 
 - [End](Keyword-End)
-- [Functions](Monkey-language-reference)
-- [Strict mode](Monkey-language-reference)
+- [Functions](Monkey-language-reference#functions)
+- [Strict mode](Monkey-language-reference#strict-mode)
 
 ## Examples
 

@@ -20,60 +20,52 @@ The IntObject box class can be used to encapsulate an int value inside an object
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ()</code>
-</h3>
+#### <code>Method New ()</code>
 
 Creates a new IntObject with the value 0.
 
-<h3 id="New(2)">
+<h4 id="New(2)"></h4>
 
-<code>Method New ( value:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method New ( value:[Int](Type-Int) )</code>
 
 Creates a new IntObject with the given value.
 
-<h3 id="New(3)">
+<h4 id="New(3)"></h4>
 
-<code>Method New ( value:[Float](Type-Float) )</code>
-</h3>
+#### <code>Method New ( value:[Float](Type-Float) )</code>
 
 Creates a new IntObject with the given float value converted to an int.
 
 ## Method Documentation
 
-<h3 id="Compare">
+<h4 id="Compare"></h4>
 
-<code>Method Compare : [Int](Type-Int) ( box:[IntObject](Class-monkey.boxes.IntObject) )</code>
-</h3>
+#### <code>Method Compare : [Int](Type-Int) ( box:[IntObject](Class-monkey.boxes.IntObject) )</code>
 
 Compares IntObjects. Returns a value \<0 if this int value is less than **box**, a value \>0 if this int value is greater than **box**, or 0 if both int values are equal.
 
-<h3 id="Equals">
+<h4 id="Equals"></h4>
 
-<code>Method Equals : [Bool](Type-Bool) ( box:[IntObject](Class-monkey.boxes.IntObject) )</code>
-</h3>
+#### <code>Method Equals : [Bool](Type-Bool) ( box:[IntObject](Class-monkey.boxes.IntObject) )</code>
 
 Tests IntObjects for equality. Returns true if the values are equal, else false.
 
-<h3 id="ToFloat">
+<h4 id="ToFloat"></h4>
 
-<code>Method ToFloat : [Float](Type-Float) ()</code>
-</h3>
+#### <code>Method ToFloat : [Float](Type-Float) ()</code>
 
 Returns the int value contained in the IntObject converted to a float.
 
-<h3 id="ToInt">
+<h4 id="ToInt"></h4>
 
-<code>Method ToInt : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method ToInt : [Int](Type-Int) ()</code>
 
 Returns the int value contained in the IntObject.
 
-<h3 id="ToString">
+<h4 id="ToString"></h4>
 
-<code>Method ToString : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method ToString : [String](Class-monkey.lang.String) ()</code>
 
 Returns the int value contained in the IntObject converted to a string.

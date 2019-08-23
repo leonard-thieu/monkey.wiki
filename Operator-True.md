@@ -7,4 +7,4 @@ Boolean expressions evaluate to either true or false. In Monkey the operators Tr
 ## See also
 
 - [False](Operator-False)
-- [Expressions](Monkey-language-reference)
+- [Expressions](Monkey-language-reference#expressions)

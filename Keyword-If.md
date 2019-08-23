@@ -32,7 +32,7 @@ Program flow can be modified within an If block using [Else](Keyword-Else) and [
 - [Elseif](Keyword-Elseif)
 - [Endif](Keyword-Endif)
 - [End](Keyword-End)
-- [Statements](Monkey-language-reference)
+- [Statements](Monkey-language-reference#statements)
 
 ## Examples
 

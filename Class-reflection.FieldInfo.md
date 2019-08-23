@@ -17,39 +17,34 @@ FieldInfo objects describe fields declared within a class.
 
 ## Property Documentation
 
-<h3 id="Attributes">
+<h4 id="Attributes"></h4>
 
-<code>Method Attributes : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Attributes : [Int](Type-Int) ()</code>
 
 Get field attributes.
 
-<h3 id="Name">
+<h4 id="Name"></h4>
 
-<code>Method Name : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Name : [String](Class-monkey.lang.String) ()</code>
 
 Name of field.
 
-<h3 id="Type">
+<h4 id="Type"></h4>
 
-<code>Method Type : [ClassInfo](Class-reflection.ClassInfo) ()</code>
-</h3>
+#### <code>Method Type : [ClassInfo](Class-reflection.ClassInfo) ()</code>
 
 Type of field.
 
 ## Method Documentation
 
-<h3 id="GetValue">
+<h4 id="GetValue"></h4>
 
-<code>Method GetValue : [Object](Class-monkey.lang.Object) ( inst:[Object](Class-monkey.lang.Object) )</code>
-</h3>
+#### <code>Method GetValue : [Object](Class-monkey.lang.Object) ( inst:[Object](Class-monkey.lang.Object) )</code>
 
 Get field value.
 
-<h3 id="SetValue">
+<h4 id="SetValue"></h4>
 
-<code>Method SetValue : [Void](Return-type-Void) ( inst:[Object](Class-monkey.lang.Object), value:[Object](Class-monkey.lang.Object) )</code>
-</h3>
+#### <code>Method SetValue : [Void](Return-type-Void) ( inst:[Object](Class-monkey.lang.Object), value:[Object](Class-monkey.lang.Object) )</code>
 
 Set field value.

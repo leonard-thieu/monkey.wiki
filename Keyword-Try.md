@@ -34,7 +34,7 @@ The Try/Catch method of error-handling allows code to be written without the nee
 - [Throw](Keyword-Throw)
 - [Throwable](Class-monkey.lang.Throwable)
 - [End](Keyword-End)
-- [Exceptions](Monkey-language-reference)
+- [Exceptions](Monkey-language-reference#exceptions)
 
 ## Examples
 

@@ -16,7 +16,7 @@ This new class can add its own fields, methods, etc, but can also over-ride the 
 
 - [Class](Keyword-Class)
 - [Super](Keyword-Super)
-- [Classes](Monkey-language-reference)
+- [Classes](Monkey-language-reference#classes)
 
 ## Examples
 

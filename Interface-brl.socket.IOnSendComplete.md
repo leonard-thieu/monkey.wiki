@@ -4,10 +4,9 @@
 
 ## Method Documentation
 
-<h3 id="OnSendComplete">
+<h4 id="OnSendComplete"></h4>
 
-<code>Method OnSendComplete : [Void](Return-type-Void) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), source:[Socket](Class-brl.socket.Socket) )</code>
-</h3>
+#### <code>Method OnSendComplete : [Void](Return-type-Void) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), source:[Socket](Class-brl.socket.Socket) )</code>
 
 This method is called when an asynchronous socket Send operation completes.
 
@@ -15,4 +14,4 @@ This method is called when an asynchronous socket Send operation completes.
 
 #### See also
 
-- [Socket.SendAsync](#Socket.SendAsync)
+- [SendAsync](Class-brl.socket.Socket#SendAsync)

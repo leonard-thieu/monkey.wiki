@@ -25,10 +25,9 @@ A ringbuffer can also dynamically resize itself as necessary so that [Put](#Put)
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ( capacity:[Int](Type-Int), dynamic:[Bool](Type-Bool) )</code>
-</h3>
+#### <code>Method New ( capacity:[Int](Type-Int), dynamic:[Bool](Type-Bool) )</code>
 
 Creates a new ringbuffer with the given capacity. This is the number of bytes the buffer can store.
 
@@ -36,61 +35,53 @@ If **dynamic** is true, the ringbuffer will grow as necessary so that [Put](#Put
 
 ## Method Documentation
 
-<h3 id="CanGet">
+<h4 id="CanGet"></h4>
 
-<code>Method CanGet : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method CanGet : [Int](Type-Int) ()</code>
 
 Returns the number of bytes that can be read from the buffer using [Get](#Get).
 
-<h3 id="CanPut">
+<h4 id="CanPut"></h4>
 
-<code>Method CanPut : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method CanPut : [Int](Type-Int) ()</code>
 
 Returns the number of bytes that can be written to the buffer using [Put](#Put).
 
-<h3 id="Capacity">
+<h4 id="Capacity"></h4>
 
-<code>Method Capacity : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Capacity : [Int](Type-Int) ()</code>
 
 Returns the size of the buffer in bytes, ie: [CanGet](#CanGet)+[CanPut](#CanPut).
 
-<h3 id="Clear">
+<h4 id="Clear"></h4>
 
-<code>Method Clear : [Void](Return-type-Void) ()</code>
-</h3>
+#### <code>Method Clear : [Void](Return-type-Void) ()</code>
 
 Empties the buffer.
 
-<h3 id="Get">
+<h4 id="Get"></h4>
 
-<code>Method Get : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Get : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
 
 Removes **count** bytes from the start of the ringbuffer and copies them to **data**/**offset**.
 
 Returns the number of bytes actually transferred.
 
-<h3 id="IsEmpty">
+<h4 id="IsEmpty"></h4>
 
-<code>Method IsEmpty : [Bool](Type-Bool) ()</code>
-</h3>
+#### <code>Method IsEmpty : [Bool](Type-Bool) ()</code>
 
 Returns true if the buffer is empty, ie: [CanGet](#CanGet)=0.
 
-<h3 id="IsFull">
+<h4 id="IsFull"></h4>
 
-<code>Method IsFull : [Bool](Type-Bool) ()</code>
-</h3>
+#### <code>Method IsFull : [Bool](Type-Bool) ()</code>
 
 Return true if the buffer is full, ie: [CanPut](#CanPut)=0.
 
-<h3 id="Put">
+<h4 id="Put"></h4>
 
-<code>Method Put : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Put : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
 
 Copies **count** bytes from **data**/**offset** and adds them to the end of the ringbuffer.
 

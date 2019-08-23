@@ -31,10 +31,9 @@
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ( protocol:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method New ( protocol:[String](Class-monkey.lang.String) )</code>
 
 Creates a new socket.
 
@@ -48,10 +47,9 @@ The supported protocols are:
 
 ## Property Documentation
 
-<h3 id="IsBound">
+<h4 id="IsBound"></h4>
 
-<code>Method IsBound : [Bool](Type-Bool) ()</code>
-</h3>
+#### <code>Method IsBound : [Bool](Type-Bool) ()</code>
 
 Returns true if the socket is currently bound to a local address.
 
@@ -59,10 +57,9 @@ Returns true if the socket is currently bound to a local address.
 
 - [Bind](#Bind)
 
-<h3 id="IsConnected">
+<h4 id="IsConnected"></h4>
 
-<code>Method IsConnected : [Bool](Type-Bool) ()</code>
-</h3>
+#### <code>Method IsConnected : [Bool](Type-Bool) ()</code>
 
 Return true id the socket is currently connected to a remote host.
 
@@ -70,33 +67,29 @@ Return true id the socket is currently connected to a remote host.
 
 - [Connect](#Connect)
 
-<h3 id="LocalAddress">
+<h4 id="LocalAddress"></h4>
 
-<code>Method LocalAddress : [SocketAddress](Class-brl.socket.SocketAddress) ()</code>
-</h3>
+#### <code>Method LocalAddress : [SocketAddress](Class-brl.socket.SocketAddress) ()</code>
 
 Returns the local address of the socket.
 
-<h3 id="Protocol">
+<h4 id="Protocol"></h4>
 
-<code>Method Protocol : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Protocol : [String](Class-monkey.lang.String) ()</code>
 
 Returns the socket protocol, either "stream", "server", or "datagram".
 
-<h3 id="RemoteAddress">
+<h4 id="RemoteAddress"></h4>
 
-<code>Method RemoteAddress : [SocketAddress](Class-brl.socket.SocketAddress) ()</code>
-</h3>
+#### <code>Method RemoteAddress : [SocketAddress](Class-brl.socket.SocketAddress) ()</code>
 
 Returns the remote address of the socket.
 
 ## Method Documentation
 
-<h3 id="Accept">
+<h4 id="Accept"></h4>
 
-<code>Method Accept : [Socket](Class-brl.socket.Socket) ()</code>
-</h3>
+#### <code>Method Accept : [Socket](Class-brl.socket.Socket) ()</code>
 
 Accepts a new connection from a remote host.
 
@@ -108,23 +101,21 @@ The socket must be a server socket. If the socket has not been bound, it will fi
 
 - [Bind](#Bind)
 
-<h3 id="AcceptAsync">
+<h4 id="AcceptAsync"></h4>
 
-<code>Method AcceptAsync : [Void](Return-type-Void) ( onComplete:[IOnAcceptComplete](Interface-brl.socket.IOnAcceptComplete) )</code>
-</h3>
+#### <code>Method AcceptAsync : [Void](Return-type-Void) ( onComplete:[IOnAcceptComplete](Interface-brl.socket.IOnAcceptComplete) )</code>
 
 Accepts a new connection from a remote host asynchronously.
 
-The method returns immediately. Once a new connection is accepted, the [OnAcceptComplete](#OnAcceptComplete) method of the **onComplete** object is called.
+The method returns immediately. Once a new connection is accepted, the [OnAcceptComplete](Interface-brl.socket.IOnAcceptComplete#OnAcceptComplete) method of the **onComplete** object is called.
 
 The socket must be a server socket.
 
 In order to allow multiple incoming connections, your code should call AcceptAsync again somewhere inside OnAcceptComplete.
 
-<h3 id="Bind">
+<h4 id="Bind"></h4>
 
-<code>Method Bind : [Bool](Type-Bool) ( host:[String](Class-monkey.lang.String), port:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Bind : [Bool](Type-Bool) ( host:[String](Class-monkey.lang.String), port:[Int](Type-Int) )</code>
 
 Binds the socket to a local host and port.
 
@@ -140,19 +131,17 @@ In the case of server sockets, Bind will cause the server to start listening.
 
 - [LocalAddress](#LocalAddress)
 
-<h3 id="BindAsync">
+<h4 id="BindAsync"></h4>
 
-<code>Method BindAsync : [Void](Return-type-Void) ( host:[String](Class-monkey.lang.String), port:[Int](Type-Int), onComplete:[IOnBindComplete](Interface-brl.socket.IOnBindComplete) )</code>
-</h3>
+#### <code>Method BindAsync : [Void](Return-type-Void) ( host:[String](Class-monkey.lang.String), port:[Int](Type-Int), onComplete:[IOnBindComplete](Interface-brl.socket.IOnBindComplete) )</code>
 
 Binds the socket to a local host and port asynchronously.
 
-The method returns immediately. Once the bind operation is complete, the [OnBindComplete](#OnBindComplete) method of the **onComplete** object is called.
+The method returns immediately. Once the bind operation is complete, the [OnBindComplete](Interface-brl.socket.IOnBindComplete#OnBindComplete) method of the **onComplete** object is called.
 
-<h3 id="Connect">
+<h4 id="Connect"></h4>
 
-<code>Method Connect : [Bool](Type-Bool) ( host:[String](Class-monkey.lang.String), port:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Connect : [Bool](Type-Bool) ( host:[String](Class-monkey.lang.String), port:[Int](Type-Int) )</code>
 
 Connects the socket to a remote host.
 
@@ -166,21 +155,19 @@ The socket must be a stream or datagram socket.
 
 - [RemoteAddress](#RemoteAddress)
 
-<h3 id="ConnectAsync">
+<h4 id="ConnectAsync"></h4>
 
-<code>Method ConnectAsync : [Void](Return-type-Void) ( host:[String](Class-monkey.lang.String), port:[Int](Type-Int), onComplete:[IOnConnectComplete](Interface-brl.socket.IOnConnectComplete) )</code>
-</h3>
+#### <code>Method ConnectAsync : [Void](Return-type-Void) ( host:[String](Class-monkey.lang.String), port:[Int](Type-Int), onComplete:[IOnConnectComplete](Interface-brl.socket.IOnConnectComplete) )</code>
 
 Connects a socket to a remote host asynchronously.
 
-The method returns immediately. Once the connection is complete, the [OnConnectComplete](#OnConnectComplete) method of the **onComplete** object is called.
+The method returns immediately. Once the connection is complete, the [OnConnectComplete](Interface-brl.socket.IOnConnectComplete#OnConnectComplete) method of the **onComplete** object is called.
 
 The socket must be a stream or datagram socket.
 
-<h3 id="Receive">
+<h4 id="Receive"></h4>
 
-<code>Method Receive : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Receive : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
 
 Receives data from a remote host and returns the number of bytes received.
 
@@ -192,10 +179,9 @@ The socket must be a connected stream or connected datagram socket.
 
 - [Send](#Send)
 
-<h3 id="ReceiveAll">
+<h4 id="ReceiveAll"></h4>
 
-<code>Method ReceiveAll : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method ReceiveAll : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
 
 Receives data from a remote host and returns the number of bytes received.
 
@@ -207,36 +193,33 @@ The socket must be a connected stream or connected datagram socket.
 
 - [Send](#Send)
 
-<h3 id="ReceiveAllAsync">
+<h4 id="ReceiveAllAsync"></h4>
 
-<code>Method ReceiveAllAsync : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), onComplete:[IOnReceiveComplete](Interface-brl.socket.IOnReceiveComplete) )</code>
-</h3>
+#### <code>Method ReceiveAllAsync : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), onComplete:[IOnReceiveComplete](Interface-brl.socket.IOnReceiveComplete) )</code>
 
 Receives data from a remote host asynchronously.
 
-The method returns immediately. Once either **count** bytes of data have been received or the socket is closed, the [OnReceiveComplete](#OnReceiveComplete) method of the **onComplete** object is called.
+The method returns immediately. Once either **count** bytes of data have been received or the socket is closed, the [OnReceiveComplete](Interface-brl.socket.IOnReceiveComplete#OnReceiveComplete) method of the **onComplete** object is called.
 
 The socket must be a connected stream or connected datagram socket.
 
 Note: Be careful not to modify **data** or **address** while the operation is in progress.
 
-<h3 id="ReceiveAsync">
+<h4 id="ReceiveAsync"></h4>
 
-<code>Method ReceiveAsync : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), onComplete:[IOnReceiveComplete](Interface-brl.socket.IOnReceiveComplete) )</code>
-</h3>
+#### <code>Method ReceiveAsync : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), onComplete:[IOnReceiveComplete](Interface-brl.socket.IOnReceiveComplete) )</code>
 
 Receives data from a remote host asynchronously.
 
-The method returns immediately. Once at least 1 byte of data has been received or the socket is closed, the [OnReceiveComplete](#OnReceiveComplete) method of the **onComplete** object is called.
+The method returns immediately. Once at least 1 byte of data has been received or the socket is closed, the [OnReceiveComplete](Interface-brl.socket.IOnReceiveComplete#OnReceiveComplete) method of the **onComplete** object is called.
 
 The socket must be a connected stream or connected datagram socket.
 
 Note: Be careful not to modify **data** or **address** while the operation is in progress.
 
-<h3 id="ReceiveFrom">
+<h4 id="ReceiveFrom"></h4>
 
-<code>Method ReceiveFrom : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), address:[SocketAddress](Class-brl.socket.SocketAddress) )</code>
-</h3>
+#### <code>Method ReceiveFrom : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), address:[SocketAddress](Class-brl.socket.SocketAddress) )</code>
 
 Receives data from a remote host and returns the number of bytes received.
 
@@ -246,14 +229,13 @@ The address of the remote host that the data was sent from is written to **addre
 
 The socket must be an unconnected datagram socket.
 
-<h3 id="ReceiveFromAsync">
+<h4 id="ReceiveFromAsync"></h4>
 
-<code>Method ReceiveFromAsync : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), address:[SocketAddress](Class-brl.socket.SocketAddress), onComplete:[IOnReceiveFromComplete](Interface-brl.socket.IOnReceiveFromComplete) )</code>
-</h3>
+#### <code>Method ReceiveFromAsync : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), address:[SocketAddress](Class-brl.socket.SocketAddress), onComplete:[IOnReceiveFromComplete](Interface-brl.socket.IOnReceiveFromComplete) )</code>
 
 Receives data from a remote host asynchronously.
 
-The method returns immediately. Once at least 1 byte of data has been received or the socket is closed, the [OnReceiveFromComplete](#OnReceiveFromComplete) method of the **onComplete** object is called.
+The method returns immediately. Once at least 1 byte of data has been received or the socket is closed, the [OnReceiveFromComplete](Interface-brl.socket.IOnReceiveFromComplete#OnReceiveFromComplete) method of the **onComplete** object is called.
 
 The address of the remote host that the data was sent from is written to **address**.
 
@@ -261,10 +243,9 @@ The socket must be an unconnected datagram socket.
 
 Note: Be careful not to modify **data** or **address** while the operation is in progress.
 
-<h3 id="Send">
+<h4 id="Send"></h4>
 
-<code>Method Send : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Send : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
 
 Sends data to a remote host and returns the number of bytes sent.
 
@@ -276,23 +257,21 @@ The socket must be a connected stream or connected datagram socket.
 
 - [Receive](#Receive)
 
-<h3 id="SendAsync">
+<h4 id="SendAsync"></h4>
 
-<code>Method SendAsync : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), onComplete:[IOnSendComplete](Interface-brl.socket.IOnSendComplete) )</code>
-</h3>
+#### <code>Method SendAsync : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), onComplete:[IOnSendComplete](Interface-brl.socket.IOnSendComplete) )</code>
 
 Sends data to a remote host asynchronously.
 
-The method returns immediately. Once all bytes of data have bben been sent or the socket is closed, the [OnSendComplete](#OnSendComplete) method of the **onComplete** object is called.
+The method returns immediately. Once all bytes of data have bben been sent or the socket is closed, the [OnSendComplete](Interface-brl.socket.IOnSendComplete#OnSendComplete) method of the **onComplete** object is called.
 
 The socket must be a connected stream or connected datagram socket.
 
 Note: Be careful not to modify **data** while the operation is in progress.
 
-<h3 id="SendTo">
+<h4 id="SendTo"></h4>
 
-<code>Method SendTo : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), address:[SocketAddress](Class-brl.socket.SocketAddress) )</code>
-</h3>
+#### <code>Method SendTo : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), address:[SocketAddress](Class-brl.socket.SocketAddress) )</code>
 
 Sends data to the remote host specified by **address** and returns the number of bytes sent.
 
@@ -306,14 +285,13 @@ The socket must be an unconnected datagram socket.
 
 - [ReceiveFrom](#ReceiveFrom)
 
-<h3 id="SendToAsync">
+<h4 id="SendToAsync"></h4>
 
-<code>Method SendToAsync : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), address:[SocketAddress](Class-brl.socket.SocketAddress), onComplete:[IOnSendToComplete](Interface-brl.socket.IOnSendToComplete) )</code>
-</h3>
+#### <code>Method SendToAsync : [Int](Type-Int) ( data:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int), address:[SocketAddress](Class-brl.socket.SocketAddress), onComplete:[IOnSendToComplete](Interface-brl.socket.IOnSendToComplete) )</code>
 
 Sends data to the remote host specified by **address** asynchronously.
 
-The method returns immediately. Once all bytes of data have been sent or the socket is closed, the [OnSendToComplete](#OnSendToComplete) method of the **onComplete** object is called.
+The method returns immediately. Once all bytes of data have been sent or the socket is closed, the [OnSendToComplete](Interface-brl.socket.IOnSendToComplete#OnSendToComplete) method of the **onComplete** object is called.
 
 The **address** parameter must contain a valid socket address.
 

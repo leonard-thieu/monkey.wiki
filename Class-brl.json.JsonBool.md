@@ -17,26 +17,22 @@
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ( value:[Bool](Type-Bool) )</code>
-</h3>
+#### <code>Method New ( value:[Bool](Type-Bool) )</code>
 
 ## Method Documentation
 
-<h3 id="BoolValue">
+<h4 id="BoolValue"></h4>
 
-<code>Method BoolValue : [Bool](Type-Bool) ()</code>
-</h3>
+#### <code>Method BoolValue : [Bool](Type-Bool) ()</code>
 
-<h3 id="ToJson">
+<h4 id="ToJson"></h4>
 
-<code>Method ToJson : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method ToJson : [String](Class-monkey.lang.String) ()</code>
 
 ## Function Documentation
 
-<h3 id="Instance">
+<h4 id="Instance"></h4>
 
-<code>Function Instance : [JsonBool](Class-brl.json.JsonBool) ( value:[Bool](Type-Bool) )</code>
-</h3>
+#### <code>Function Instance : [JsonBool](Class-brl.json.JsonBool) ( value:[Bool](Type-Bool) )</code>

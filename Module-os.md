@@ -47,31 +47,27 @@ IMPORTANT: The os module is currently only available for the glfw and stdcpp tar
 
 ## Function Documentation
 
-<h3 id="AppArgs">
+<h4 id="AppArgs"></h4>
 
-<code>Function AppArgs : String[] ()</code>
-</h3>
+#### <code>Function AppArgs : String[] ()</code>
 
 Returns the application startup parameters.
 
-<h3 id="AppPath">
+<h4 id="AppPath"></h4>
 
-<code>Function AppPath : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Function AppPath : [String](Class-monkey.lang.String) ()</code>
 
 Returns the file system path of the currently running application.
 
-<h3 id="ChangeDir">
+<h4 id="ChangeDir"></h4>
 
-<code>Function ChangeDir : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function ChangeDir : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
 
 Changes the current directory of the running application.
 
-<h3 id="CopyDir">
+<h4 id="CopyDir"></h4>
 
-<code>Function CopyDir : [Int](Type-Int) ( srcpath:[String](Class-monkey.lang.String), dstpath:[String](Class-monkey.lang.String), recursive:[Bool](Type-Bool), hidden:[Bool](Type-Bool) )</code>
-</h3>
+#### <code>Function CopyDir : [Int](Type-Int) ( srcpath:[String](Class-monkey.lang.String), dstpath:[String](Class-monkey.lang.String), recursive:[Bool](Type-Bool), hidden:[Bool](Type-Bool) )</code>
 
 Copies the directory at srcpath to dstpath, creating dstpath if necessary.
 
@@ -79,126 +75,111 @@ If recursive is True, then subdirectories are also copied.
 
 If hidden is True, then hidden files - files starting with a dot - are also copied.
 
-<h3 id="CopyFile">
+<h4 id="CopyFile"></h4>
 
-<code>Function CopyFile : [Int](Type-Int) ( src:[String](Class-monkey.lang.String), dst:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function CopyFile : [Int](Type-Int) ( src:[String](Class-monkey.lang.String), dst:[String](Class-monkey.lang.String) )</code>
 
 Copies a file from srcpath to dstpath.
 
-<h3 id="CreateDir">
+<h4 id="CreateDir"></h4>
 
-<code>Function CreateDir : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function CreateDir : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
 
 Create a new directory at path.
 
-<h3 id="CurrentDir">
+<h4 id="CurrentDir"></h4>
 
-<code>Function CurrentDir : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Function CurrentDir : [String](Class-monkey.lang.String) ()</code>
 
 Returns the current directory of the currently running application.
 
-<h3 id="DeleteDir">
+<h4 id="DeleteDir"></h4>
 
-<code>Function DeleteDir : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
-
-Deletes the directory at path.
-
-If recursive is True, then subdirectories are also deleted - use with care!
-
-<h3 id="DeleteDir(2)">
-
-<code>Function DeleteDir : [Int](Type-Int) ( path:[String](Class-monkey.lang.String), recursive:[Bool](Type-Bool) )</code>
-</h3>
+#### <code>Function DeleteDir : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
 
 Deletes the directory at path.
 
 If recursive is True, then subdirectories are also deleted - use with care!
 
-<h3 id="DeleteFile">
+<h4 id="DeleteDir(2)"></h4>
 
-<code>Function DeleteFile : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function DeleteDir : [Int](Type-Int) ( path:[String](Class-monkey.lang.String), recursive:[Bool](Type-Bool) )</code>
+
+Deletes the directory at path.
+
+If recursive is True, then subdirectories are also deleted - use with care!
+
+<h4 id="DeleteFile"></h4>
+
+#### <code>Function DeleteFile : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
 
 Deletes the specified file.
 
-<h3 id="Execute">
+<h4 id="Execute"></h4>
 
-<code>Function Execute : [Int](Type-Int) ( cmd:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function Execute : [Int](Type-Int) ( cmd:[String](Class-monkey.lang.String) )</code>
 
 Executes a shell command and returns the result. This is generally 0 for success, or non-0 for failure.
 
-<h3 id="ExitApp">
+<h4 id="ExitApp"></h4>
 
-<code>Function ExitApp : [Int](Type-Int) ( retcode:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function ExitApp : [Int](Type-Int) ( retcode:[Int](Type-Int) )</code>
 
 Exits the application with the given return code.
 
 In general, ExitApp should return 0 if successful, or <0 upon failure.
 
-<h3 id="ExtractDir">
+<h4 id="ExtractDir"></h4>
 
-<code>Function ExtractDir : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function ExtractDir : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
 
 Extracts and returns the directory of a file system path.
 
-<h3 id="ExtractExt">
+<h4 id="ExtractExt"></h4>
 
-<code>Function ExtractExt : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function ExtractExt : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
 
 Extracts and returns the file type extension of a file system path.
 
-<h3 id="FileSize">
+<h4 id="FileSize"></h4>
 
-<code>Function FileSize : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function FileSize : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
 
 Return the length of a file, in bytes.
 
-<h3 id="FileTime">
+<h4 id="FileTime"></h4>
 
-<code>Function FileTime : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function FileTime : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
 
 Returns the time the file at path was last modified.
 
-<h3 id="FileType">
+<h4 id="FileType"></h4>
 
-<code>Function FileType : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function FileType : [Int](Type-Int) ( path:[String](Class-monkey.lang.String) )</code>
 
 Returns an integer representing the type of a file, one of: 0 for no file, 1 for a normal file, 2 for a directory.
 
-<h3 id="GetEnv">
+<h4 id="GetEnv"></h4>
 
-<code>Function GetEnv : [String](Class-monkey.lang.String) ( name:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function GetEnv : [String](Class-monkey.lang.String) ( name:[String](Class-monkey.lang.String) )</code>
 
 Gets an environment variable.
 
-<h3 id="HostOS">
+<h4 id="HostOS"></h4>
 
-<code>Function HostOS : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Function HostOS : [String](Class-monkey.lang.String) ()</code>
 
 Returns a string describing the host operating system. The returned value will be one of:
 
-| HostOS | Operating system
-| `winnt` | Windows
-| `macos` | MacOS
-| `linux` | Linux
+| HostOS | Operating system |
+| --- | --- |
+| `winnt` | Windows |
+| `macos` | MacOS |
+| `linux` | Linux |
 
-<h3 id="LoadDir">
+<h4 id="LoadDir"></h4>
 
-<code>Function LoadDir : String[] ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function LoadDir : String[] ( path:[String](Class-monkey.lang.String) )</code>
 
 Loads the file names in the directory specified by path into a string array.
 
@@ -206,10 +187,9 @@ If recursive is True, LoadDir will also load file names in subdirectories, but w
 
 If hidden is True, then hidden files - files starting with a dot - are also loaded.
 
-<h3 id="LoadDir(2)">
+<h4 id="LoadDir(2)"></h4>
 
-<code>Function LoadDir : String[] ( path:[String](Class-monkey.lang.String), recursive:[Bool](Type-Bool), hidden:[Bool](Type-Bool) )</code>
-</h3>
+#### <code>Function LoadDir : String[] ( path:[String](Class-monkey.lang.String), recursive:[Bool](Type-Bool), hidden:[Bool](Type-Bool) )</code>
 
 Loads the file names in the directory specified by path into a string array.
 
@@ -217,53 +197,46 @@ If recursive is True, LoadDir will also load file names in subdirectories.
 
 If hidden is True, then hidden files - files starting with a dot - are also loaded.
 
-<h3 id="LoadString">
+<h4 id="LoadString"></h4>
 
-<code>Function LoadString : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function LoadString : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
 
 Loads a string from the file at path.
 
-<h3 id="RealPath">
+<h4 id="RealPath"></h4>
 
-<code>Function RealPath : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function RealPath : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
 
 Returns the real, or 'absolute', file system path corresponding to the given path.
 
-<h3 id="SaveString">
+<h4 id="SaveString"></h4>
 
-<code>Function SaveString : [Int](Type-Int) ( str:[String](Class-monkey.lang.String), path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function SaveString : [Int](Type-Int) ( str:[String](Class-monkey.lang.String), path:[String](Class-monkey.lang.String) )</code>
 
 Saves str to a file specified by path.
 
 If a file already exists at path, it will be overwritten.
 
-<h3 id="SetEnv">
+<h4 id="SetEnv"></h4>
 
-<code>Function SetEnv : [Int](Type-Int) ( name:[String](Class-monkey.lang.String), value:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function SetEnv : [Int](Type-Int) ( name:[String](Class-monkey.lang.String), value:[String](Class-monkey.lang.String) )</code>
 
 Sets an environment variable.
 
-<h3 id="StripAll">
+<h4 id="StripAll"></h4>
 
-<code>Function StripAll : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function StripAll : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
 
 Removes both the directory and file extension from a file system path, returning just the file name.
 
-<h3 id="StripDir">
+<h4 id="StripDir"></h4>
 
-<code>Function StripDir : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function StripDir : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
 
 Removes the directory from a file system path, and returns the file name and extension.
 
-<h3 id="StripExt">
+<h4 id="StripExt"></h4>
 
-<code>Function StripExt : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function StripExt : [String](Class-monkey.lang.String) ( path:[String](Class-monkey.lang.String) )</code>
 
 Extracts and returns the file extension of a file system path.

@@ -27,7 +27,7 @@ The Exit keyword can be used to 'jump out' of a While loop, continuing execution
 - [Wend](Keyword-Wend)
 - [Repeat](Keyword-Repeat)
 - [Exit](Keyword-Exit)
-- [Statements](Monkey-language-reference)
+- [Statements](Monkey-language-reference#statements)
 
 ## Examples
 

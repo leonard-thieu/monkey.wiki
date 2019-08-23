@@ -26,7 +26,7 @@ A range of comma-separated values can be handled in a single Case statement to a
 
 - [Case](Keyword-Case)
 - [Default](Keyword-Default)
-- [Statements](Monkey-language-reference)
+- [Statements](Monkey-language-reference#statements)
 
 ## Examples
 

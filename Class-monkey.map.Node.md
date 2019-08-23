@@ -7,8 +7,8 @@ Node objects are responsible for mainting the association between keys and value
 
 ## Methods
 
-- <code>[NextNode](#NextNode) : [Node](Class-monkey.list.Node) ()</code>
-- <code>[PrevNode](#PrevNode) : [Node](Class-monkey.list.Node) ()</code>
+- <code>[NextNode](#NextNode) : [Node](Class-monkey.map.Node) ()</code>
+- <code>[PrevNode](#PrevNode) : [Node](Class-monkey.map.Node) ()</code>
 
 ## Detailed Discussion
 
@@ -16,35 +16,31 @@ Node objects are responsible for mainting the association between keys and value
 
 ## Property Documentation
 
-<h3 id="Key">
+<h4 id="Key"></h4>
 
-<code>Method Key : K ()</code>
-</h3>
+#### <code>Method Key : K ()</code>
 
 Returns the key contained in the map node.
 
-<h3 id="Value">
+<h4 id="Value"></h4>
 
-<code>Method Value : V ()</code>
-</h3>
+#### <code>Method Value : V ()</code>
 
 Returns the value contained in the map node.
 
 ## Method Documentation
 
-<h3 id="NextNode">
+<h4 id="NextNode"></h4>
 
-<code>Method NextNode : [Node](Class-monkey.list.Node) ()</code>
-</h3>
+#### <code>Method NextNode : [Node](Class-monkey.map.Node) ()</code>
 
 Returns the next node in the map, or Null if this is the last node.
 
 Nodes are sorted by key, so the next node's key will always have a greater value than this node.
 
-<h3 id="PrevNode">
+<h4 id="PrevNode"></h4>
 
-<code>Method PrevNode : [Node](Class-monkey.list.Node) ()</code>
-</h3>
+#### <code>Method PrevNode : [Node](Class-monkey.map.Node) ()</code>
 
 Returns the previous node in the map, or Null if this is the first node.
 

@@ -13,6 +13,6 @@ A tcp stream represents a synchronous tcp connection to a host on the internet.
 
 A tcp stream represents a synchronous tcp connection to a host on the internet.
 
-Please see the [TcpStream](#TcpStream) class reference for more information.
+Please see the [TcpStream](Class-brl.tcpstream.TcpStream) class reference for more information.
 
 Tcp streams are only currently supported on the android, ios, win8, glfw and stdcpp targets.

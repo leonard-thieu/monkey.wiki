@@ -47,42 +47,37 @@ Some types of streams are also seekable, meaning they support an internal 'posit
 
 ## Property Documentation
 
-<h3 id="Eof">
+<h4 id="Eof"></h4>
 
-<code>Method Eof : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Eof : [Int](Type-Int) ()</code>
 
 Returns 1 if end-of-file has been reached, -1 if an IO error has occurred or 0 if the stream can be read.
 
-<h3 id="Length">
+<h4 id="Length"></h4>
 
-<code>Method Length : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Length : [Int](Type-Int) ()</code>
 
 Returns the stream length if the stream is seekable, else 0.
 
-<h3 id="Position">
+<h4 id="Position"></h4>
 
-<code>Method Position : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Position : [Int](Type-Int) ()</code>
 
 Returns the read/write position within the stream if the stream is seekable, else 0.
 
 ## Method Documentation
 
-<h3 id="Close">
+<h4 id="Close"></h4>
 
-<code>Method Close : [Void](Return-type-Void) ()</code>
-</h3>
+#### <code>Method Close : [Void](Return-type-Void) ()</code>
 
 Closes the stream and released any OS resources in use.
 
 This method should always be used when you are finished with a stream.
 
-<h3 id="Read">
+<h4 id="Read"></h4>
 
-<code>Method Read : [Int](Type-Int) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Read : [Int](Type-Int) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
 
 Reads **count** bytes from the stream into **databuffer**, starting at address **offset** within the databuffer.
 
@@ -90,17 +85,15 @@ Returns the number of bytes actually read. This may be less than **count** if an
 
 If **count** is non-zero, this method will block until either at least 1 byte is available to be read, an IO error occurs or end-of-file has been reached.
 
-<h3 id="ReadAll">
+<h4 id="ReadAll"></h4>
 
-<code>Method ReadAll : [DataBuffer](Class-brl.databuffer.DataBuffer) ()</code>
-</h3>
+#### <code>Method ReadAll : [DataBuffer](Class-brl.databuffer.DataBuffer) ()</code>
 
 Reads all remaining bytes from the stream into a databuffer.
 
-<h3 id="ReadAll(2)">
+<h4 id="ReadAll(2)"></h4>
 
-<code>Method ReadAll : [Void](Return-type-Void) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method ReadAll : [Void](Return-type-Void) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
 
 Reads **count** bytes from the stream into **databuffer**, starting at address **offset** within the databuffer.
 
@@ -108,71 +101,63 @@ If **count** is non-zero, this method will block until all bytes have been read.
 
 A [StreamReadError](Class-brl.stream.StreamError) is thrown if not all bytes could be read.
 
-<h3 id="ReadByte">
+<h4 id="ReadByte"></h4>
 
-<code>Method ReadByte : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method ReadByte : [Int](Type-Int) ()</code>
 
 Reads an 8 bit byte from the stream.
 
 A [StreamReadError](Class-brl.stream.StreamError) will be thrown if a value could not be read.
 
-<h3 id="ReadFloat">
+<h4 id="ReadFloat"></h4>
 
-<code>Method ReadFloat : [Float](Type-Float) ()</code>
-</h3>
+#### <code>Method ReadFloat : [Float](Type-Float) ()</code>
 
 Reads a 32 bit float value from the stream.
 
 A [StreamReadError](Class-brl.stream.StreamError) will be thrown if a value could not be read.
 
-<h3 id="ReadInt">
+<h4 id="ReadInt"></h4>
 
-<code>Method ReadInt : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method ReadInt : [Int](Type-Int) ()</code>
 
 Reads a 32 bit int value from the stream.
 
 A [StreamReadError](Class-brl.stream.StreamError) will be thrown if a value could not be read.
 
-<h3 id="ReadShort">
+<h4 id="ReadShort"></h4>
 
-<code>Method ReadShort : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method ReadShort : [Int](Type-Int) ()</code>
 
 Reads a 16 bit int value from the stream.
 
 A [StreamReadError](Class-brl.stream.StreamError) will be thrown if a value could not be read.
 
-<h3 id="ReadString">
+<h4 id="ReadString"></h4>
 
-<code>Method ReadString : [String](Class-monkey.lang.String) ( encoding:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method ReadString : [String](Class-monkey.lang.String) ( encoding:[String](Class-monkey.lang.String) )</code>
 
 Reads all bytes from the stream until end-of-file and converts them to a string using the given **encoding**.
 
 **encoding** should be `utf8` or `ascii`.
 
-<h3 id="ReadString(2)">
+<h4 id="ReadString(2)"></h4>
 
-<code>Method ReadString : [String](Class-monkey.lang.String) ( count:[Int](Type-Int), encoding:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method ReadString : [String](Class-monkey.lang.String) ( count:[Int](Type-Int), encoding:[String](Class-monkey.lang.String) )</code>
 
 Reads **count** bytes from the stream and converts them to a string using the given **encoding**.
 
 **encoding** should be `utf8` or `ascii`.
 
-<h3 id="Seek">
+<h4 id="Seek"></h4>
 
-<code>Method Seek : [Int](Type-Int) ( position:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Seek : [Int](Type-Int) ( position:[Int](Type-Int) )</code>
 
 If the stream is seekable, adjusts the read/write position within the stream and returns the new read/write position.
 
-<h3 id="Write">
+<h4 id="Write"></h4>
 
-<code>Method Write : [Int](Type-Int) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Write : [Int](Type-Int) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
 
 Writes **count** bytes from **databuffer** to the stream, starting at address **offset** within the databuffer.
 
@@ -180,55 +165,49 @@ Returns the number of bytes actually written. This will be the same as **count**
 
 This method may block if the underlying stream is full.
 
-<h3 id="WriteAll">
+<h4 id="WriteAll"></h4>
 
-<code>Method WriteAll : [Void](Return-type-Void) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method WriteAll : [Void](Return-type-Void) ( buffer:[DataBuffer](Class-brl.databuffer.DataBuffer), offset:[Int](Type-Int), count:[Int](Type-Int) )</code>
 
 Writes **count** bytes from **databuffer** to the stream, starting at address **offset** within the databuffer.
 
 A [StreamWriteError](Class-brl.stream.StreamWriteError) is thrown if not all bytes could be written.
 
-<h3 id="WriteByte">
+<h4 id="WriteByte"></h4>
 
-<code>Method WriteByte : [Void](Return-type-Void) ( value:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method WriteByte : [Void](Return-type-Void) ( value:[Int](Type-Int) )</code>
 
 Writes an 8 bit byte to the stream.
 
 A [StreamWriteError](Class-brl.stream.StreamWriteError) will be thrown if **value** could not be written.
 
-<h3 id="WriteFloat">
+<h4 id="WriteFloat"></h4>
 
-<code>Method WriteFloat : [Void](Return-type-Void) ( value:[Float](Type-Float) )</code>
-</h3>
+#### <code>Method WriteFloat : [Void](Return-type-Void) ( value:[Float](Type-Float) )</code>
 
 Writes a 32 bit float value to the stream.
 
 A [StreamWriteError](Class-brl.stream.StreamWriteError) will be thrown if **value** could not be written.
 
-<h3 id="WriteInt">
+<h4 id="WriteInt"></h4>
 
-<code>Method WriteInt : [Void](Return-type-Void) ( value:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method WriteInt : [Void](Return-type-Void) ( value:[Int](Type-Int) )</code>
 
 Writes a 32 bit int value to the stream.
 
 A [StreamWriteError](Class-brl.stream.StreamWriteError) will be thrown if **value** could not be written.
 
-<h3 id="WriteShort">
+<h4 id="WriteShort"></h4>
 
-<code>Method WriteShort : [Void](Return-type-Void) ( value:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method WriteShort : [Void](Return-type-Void) ( value:[Int](Type-Int) )</code>
 
 Write a 16 bit int value to the stream.
 
 A [StreamWriteError](Class-brl.stream.StreamWriteError) will be thrown if **value** could not be written.
 
-<h3 id="WriteString">
+<h4 id="WriteString"></h4>
 
-<code>Method WriteString : [Void](Return-type-Void) ( value:[String](Class-monkey.lang.String), encoding:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method WriteString : [Void](Return-type-Void) ( value:[String](Class-monkey.lang.String), encoding:[String](Class-monkey.lang.String) )</code>
 
 Writes a string to the stream using the given **encoding**.
 

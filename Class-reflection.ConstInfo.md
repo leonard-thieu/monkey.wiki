@@ -16,32 +16,28 @@ ConstInfo objects describe constant values declared by your program.
 
 ## Property Documentation
 
-<h3 id="Attributes">
+<h4 id="Attributes"></h4>
 
-<code>Method Attributes : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Attributes : [Int](Type-Int) ()</code>
 
 Get const attributes.
 
-<h3 id="Name">
+<h4 id="Name"></h4>
 
-<code>Method Name : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method Name : [String](Class-monkey.lang.String) ()</code>
 
 Get name of const.
 
-<h3 id="Type">
+<h4 id="Type"></h4>
 
-<code>Method Type : [ClassInfo](Class-reflection.ClassInfo) ()</code>
-</h3>
+#### <code>Method Type : [ClassInfo](Class-reflection.ClassInfo) ()</code>
 
 Get type of const.
 
 ## Method Documentation
 
-<h3 id="GetValue">
+<h4 id="GetValue"></h4>
 
-<code>Method GetValue : [Object](Class-monkey.lang.Object) ()</code>
-</h3>
+#### <code>Method GetValue : [Object](Class-monkey.lang.Object) ()</code>
 
 Get value of const.

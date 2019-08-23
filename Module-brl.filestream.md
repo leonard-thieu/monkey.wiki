@@ -12,4 +12,4 @@ A filestream allows you to read/write data from/to a file.
 
 A filestream allows you to read/write data from/to a file.
 
-Please see the [FileStream](#FileStream) class for more information on filestreams.
+Please see the [FileStream](Class-brl.filestream.FileStream) class for more information on filestreams.

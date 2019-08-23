@@ -34,10 +34,9 @@ No mojo functions or methods should be used before OnCreate is called! Before th
 
 ## Method Documentation
 
-<h3 id="OnBack">
+<h4 id="OnBack"></h4>
 
-<code>Method OnBack : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method OnBack : [Int](Type-Int) ()</code>
 
 This method is called when the application's 'back' button is pressed.
 
@@ -47,10 +46,9 @@ By default, the OnBack method calls OnClose. To override this behavior, you must
 
 Important! On Windows Phone 8, The only time you can end an application is when the OS calls your app's OnClose or OnBack method. To end an application, use [EndApp](Module-mojo.app#EndApp).
 
-<h3 id="OnClose">
+<h4 id="OnClose"></h4>
 
-<code>Method OnClose : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method OnClose : [Int](Type-Int) ()</code>
 
 This method is called when the application's 'close' button is pressed.
 
@@ -60,10 +58,9 @@ By default, the OnClose method calls EndApp. To override this behavior, you must
 
 Important! On Windows Phone 8, The only time you can end an application is when the OS calls your app's OnClose or OnBack method. To end an application, use [EndApp](Module-mojo.app#EndApp).
 
-<h3 id="OnCreate">
+<h4 id="OnCreate"></h4>
 
-<code>Method OnCreate : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method OnCreate : [Int](Type-Int) ()</code>
 
 The OnCreate method is called when mojo has been initialized and the application has been successfully created.
 
@@ -71,10 +68,9 @@ At this point, applications can start loading resources such as images and sound
 
 The return value of this method is currently ignored, but should be 0 for future compatibility.
 
-<h3 id="OnLoading">
+<h4 id="OnLoading"></h4>
 
-<code>Method OnLoading : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method OnLoading : [Int](Type-Int) ()</code>
 
 This method is called instead of OnRender when the application should render itself, but there are still resources such as images or sounds in the process of being loaded.
 
@@ -84,10 +80,9 @@ The return value of this method is currently ignored, but should be 0 for future
 
 - [OnRender](#OnRender)
 
-<h3 id="OnRender">
+<h4 id="OnRender"></h4>
 
-<code>Method OnRender : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method OnRender : [Int](Type-Int) ()</code>
 
 This method is automatically called when the application should render itself, such as when the application first starts, or following an OnUpdate call.
 
@@ -100,10 +95,9 @@ The return value of this method is currently ignored, but should be 0 for future
 - [OnUpdate](#OnUpdate)
 - [OnLoading](#OnLoading)
 
-<h3 id="OnResize">
+<h4 id="OnResize"></h4>
 
-<code>Method OnResize : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method OnResize : [Int](Type-Int) ()</code>
 
 This method is called when the application's device window size changes.
 
@@ -111,10 +105,9 @@ This can occur on the desktop target when a window is resized, or on portable ta
 
 To determine the new window size, use the [DeviceWidth](Module-mojo.app#DeviceWidth) and [DeviceHeight](Module-mojo.app#DeviceHeight) functions.
 
-<h3 id="OnResume">
+<h4 id="OnResume"></h4>
 
-<code>Method OnResume : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method OnResume : [Int](Type-Int) ()</code>
 
 OnResume is called when your application is made active again after having been in a suspended state.
 
@@ -124,10 +117,9 @@ The return value of this method is currently ignored, but should be 0 for future
 
 - [OnSuspend](#OnSuspend)
 
-<h3 id="OnSuspend">
+<h4 id="OnSuspend"></h4>
 
-<code>Method OnSuspend : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method OnSuspend : [Int](Type-Int) ()</code>
 
 OnSuspend is called when your application is about to be suspended.
 
@@ -141,10 +133,9 @@ The return value from this method is currently ignored, but should be 0 for futu
 
 - [OnResume](#OnResume)
 
-<h3 id="OnUpdate">
+<h4 id="OnUpdate"></h4>
 
-<code>Method OnUpdate : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method OnUpdate : [Int](Type-Int) ()</code>
 
 This method is automatically called when the application's update timer ticks. Once OnUpdate has been called, mojo will then attempt to call OnRender as soon as possible.
 

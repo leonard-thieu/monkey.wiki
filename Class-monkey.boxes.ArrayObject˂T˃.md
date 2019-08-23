@@ -14,18 +14,16 @@ The ArrayObject box class is a generic class that can be used to encapsulate an 
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ( value:T )</code>
-</h3>
+#### <code>Method New ( value:T )</code>
 
 Creates a new ArrayObject with the given array.
 
 ## Method Documentation
 
-<h3 id="ToArray">
+<h4 id="ToArray"></h4>
 
-<code>Method ToArray : T[] ()</code>
-</h3>
+#### <code>Method ToArray : T[] ()</code>
 
 Returns the array contained in the ArrayObject.

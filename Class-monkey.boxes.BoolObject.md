@@ -16,32 +16,28 @@ The BoolObject box class can be used to encapsulate an bool value inside an obje
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ()</code>
-</h3>
+#### <code>Method New ()</code>
 
 Creates a new BoolObject that contains the value false.
 
-<h3 id="New(2)">
+<h4 id="New(2)"></h4>
 
-<code>Method New ( value:[Bool](Type-Bool) )</code>
-</h3>
+#### <code>Method New ( value:[Bool](Type-Bool) )</code>
 
 Creates a new BoolObject with the given value.
 
 ## Method Documentation
 
-<h3 id="Equals">
+<h4 id="Equals"></h4>
 
-<code>Method Equals : [Bool](Type-Bool) ( box:[BoolObject](Class-monkey.boxes.BoolObject) )</code>
-</h3>
+#### <code>Method Equals : [Bool](Type-Bool) ( box:[BoolObject](Class-monkey.boxes.BoolObject) )</code>
 
 Returns 'true' if the value contained in the BoolObject equals the value contained in **box**.
 
-<h3 id="ToBool">
+<h4 id="ToBool"></h4>
 
-<code>Method ToBool : [Bool](Type-Bool) ()</code>
-</h3>
+#### <code>Method ToBool : [Bool](Type-Bool) ()</code>
 
 Returns the bool value contained in the BoolObject.

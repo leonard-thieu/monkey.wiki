@@ -97,27 +97,24 @@ End
 ```
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ( initialCapacity:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method New ( initialCapacity:[Int](Type-Int) )</code>
 
 Creates a pool containing **initialCapacity** objects.
 
 ## Method Documentation
 
-<h3 id="Allocate">
+<h4 id="Allocate"></h4>
 
-<code>Method Allocate : T ()</code>
-</h3>
+#### <code>Method Allocate : T ()</code>
 
 Allocates an object from the pool.
 
 If the pool is empty, an object created using [New](Operator-New) is returned instead.
 
-<h3 id="Free">
+<h4 id="Free"></h4>
 
-<code>Method Free : [Void](Return-type-Void) ( t:T )</code>
-</h3>
+#### <code>Method Free : [Void](Return-type-Void) ( t:T )</code>
 
 Adds an object to the pool. This object is then available for future use by [Allocate](#Allocate).

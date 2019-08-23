@@ -1,4 +1,4 @@
-A ringbuffer is a circular FIFO buffer that wraps a [DataBuffer](#DataBuffer).
+A ringbuffer is a circular FIFO buffer that wraps a [DataBuffer](Class-brl.databuffer.DataBuffer).
 
 ## Imports
 
@@ -10,6 +10,6 @@ A ringbuffer is a circular FIFO buffer that wraps a [DataBuffer](#DataBuffer).
 
 ## Detailed Discussion
 
-A ringbuffer is a circular FIFO buffer that wraps a [DataBuffer](#DataBuffer).
+A ringbuffer is a circular FIFO buffer that wraps a [DataBuffer](Class-brl.databuffer.DataBuffer).
 
-See the [RingBuffer](#RingBuffer) class for more information.
+See the [RingBuffer](Class-brl.ringbuffer.RingBuffer) class for more information.

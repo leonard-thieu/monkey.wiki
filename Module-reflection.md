@@ -56,7 +56,7 @@ In addition, you must provide a 'reflection filter' to specify which modules are
 The simplest way to set the reflection filter is to use the wildcard character '*' on its own, eg:
 
 ```monkey
-#REFLECTION_FILTER="*"    'reflect everything!
+#REFLECTION_FILTER="*"  'reflect everything!
 
 Import reflection
 ```
@@ -66,20 +66,20 @@ However, this will cause *all* modules to be reflected, which in the case of eve
 Multiple reflection filters may be specified using the ';' separator character, eg:
 
 ```monkey
-#REFLECTION_FILTER="myapp.gadgets;myapp.listeneres"    'reflect both the myapp.gadgets and myapp.listeners modules
+#REFLECTION_FILTER="myapp.gadgets;myapp.listeneres" 'reflect both the myapp.gadgets and myapp.listeners modules
 ```
 
 The reflection filter may also be appended to using the preprocessor += operator, eg:
 
 ```monkey
-REFLECTION_FILTER="myapp.gadgets"                        'reflect the myapp.gadgets module...
-REFLECTION_FILTER+="myapp.listeners"                    '...and the myapp.listeners module.
+REFLECTION_FILTER="myapp.gadgets"       'reflect the myapp.gadgets module...
+REFLECTION_FILTER+="myapp.listeners"    '...and the myapp.listeners module.
 ```
 
 Using the '*' wildcard, sets of 'submodules can be specified, eg:
 
 ```monkey
-REFLECTION_FILTER="myapp.gadgets;myapp.gadgets.*"        'reflect the myapp.gadgets module AND any myapp.gadgets submodules.
+REFLECTION_FILTER="myapp.gadgets;myapp.gadgets.*"   'reflect the myapp.gadgets module AND any myapp.gadgets submodules.
 ```
 
 ### Declaration names
@@ -174,10 +174,9 @@ End
 
 ## Function Documentation
 
-<h3 id="ArrayClass">
+<h4 id="ArrayClass"></h4>
 
-<code>Function ArrayClass : [ClassInfo](Class-reflection.ClassInfo) ( elementType:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function ArrayClass : [ClassInfo](Class-reflection.ClassInfo) ( elementType:[String](Class-monkey.lang.String) )</code>
 
 Returns the class of an array.
 
@@ -187,19 +186,17 @@ The elementType parameter may itself be an array, in which case the returned cla
 
 This is actually the class of the objects used to box arrays, since arrays aren't objects and therefore don't have a class.
 
-<h3 id="BoolClass">
+<h4 id="BoolClass"></h4>
 
-<code>Function BoolClass : [ClassInfo](Class-reflection.ClassInfo) ()</code>
-</h3>
+#### <code>Function BoolClass : [ClassInfo](Class-reflection.ClassInfo) ()</code>
 
 Returns the class of a 'bool'.
 
 This is actually the class of the objects used to box bools, since bools aren't objects and therefore don't have a class.
 
-<h3 id="BoxBool">
+<h4 id="BoxBool"></h4>
 
-<code>Function BoxBool : [Object](Class-monkey.lang.Object) ( value:[Bool](Type-Bool) )</code>
-</h3>
+#### <code>Function BoxBool : [Object](Class-monkey.lang.Object) ( value:[Bool](Type-Bool) )</code>
 
 Creates a box object with the given value.
 
@@ -211,10 +208,9 @@ Box objects are also returned by the GetValue methods of ConstInfo, FieldInfo an
 
 - [UnboxBool](#UnboxBool)
 
-<h3 id="BoxFloat">
+<h4 id="BoxFloat"></h4>
 
-<code>Function BoxFloat : [Object](Class-monkey.lang.Object) ( value:[Float](Type-Float) )</code>
-</h3>
+#### <code>Function BoxFloat : [Object](Class-monkey.lang.Object) ( value:[Float](Type-Float) )</code>
 
 Creates a box object with the given value.
 
@@ -226,10 +222,9 @@ Box objects are also returned by the GetValue methods of ConstInfo, FieldInfo an
 
 - [UnboxFloat](#UnboxFloat)
 
-<h3 id="BoxInt">
+<h4 id="BoxInt"></h4>
 
-<code>Function BoxInt : [Object](Class-monkey.lang.Object) ( value:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function BoxInt : [Object](Class-monkey.lang.Object) ( value:[Int](Type-Int) )</code>
 
 Creates a box object with the given value.
 
@@ -241,10 +236,9 @@ Box objects are also returned by the GetValue methods of ConstInfo, FieldInfo an
 
 - [UnboxInt](#UnboxInt)
 
-<h3 id="BoxString">
+<h4 id="BoxString"></h4>
 
-<code>Function BoxString : [Object](Class-monkey.lang.Object) ( value:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function BoxString : [Object](Class-monkey.lang.Object) ( value:[String](Class-monkey.lang.String) )</code>
 
 Creates a box object with the given value.
 
@@ -256,145 +250,132 @@ Box objects are also returned by the GetValue methods of ConstInfo, FieldInfo an
 
 - [UnboxString](#UnboxString)
 
-<h3 id="FloatClass">
+<h4 id="FloatClass"></h4>
 
-<code>Function FloatClass : [ClassInfo](Class-reflection.ClassInfo) ()</code>
-</h3>
+#### <code>Function FloatClass : [ClassInfo](Class-reflection.ClassInfo) ()</code>
 
 Returns the class of a 'float'.
 
 This is actually the class of the objects used to box floats, since floats aren't objects and therefore don't have a class.
 
-<h3 id="GetClass">
+<h4 id="GetClass"></h4>
 
-<code>Function GetClass : [ClassInfo](Class-reflection.ClassInfo) ( name:[String](Class-monkey.lang.String) )</code>
-</h3>
-
-Returns the ClassInfo object with the given name, or Null if no object is found.
-
-#### See also
-
-- [GetClasses](#GetClasses)
-- [ClassInfo](#ClassInfo)
-
-<h3 id="GetClass(2)">
-
-<code>Function GetClass : [ClassInfo](Class-reflection.ClassInfo) ( obj:[Object](Class-monkey.lang.Object) )</code>
-</h3>
+#### <code>Function GetClass : [ClassInfo](Class-reflection.ClassInfo) ( name:[String](Class-monkey.lang.String) )</code>
 
 Returns the ClassInfo object with the given name, or Null if no object is found.
 
 #### See also
 
 - [GetClasses](#GetClasses)
-- [ClassInfo](#ClassInfo)
+- [ClassInfo](Class-reflection.ClassInfo)
 
-<h3 id="GetClasses">
+<h4 id="GetClass(2)"></h4>
 
-<code>Function GetClasses : ClassInfo[] ()</code>
-</h3>
+#### <code>Function GetClass : [ClassInfo](Class-reflection.ClassInfo) ( obj:[Object](Class-monkey.lang.Object) )</code>
+
+Returns the ClassInfo object with the given name, or Null if no object is found.
+
+#### See also
+
+- [GetClasses](#GetClasses)
+- [ClassInfo](Class-reflection.ClassInfo)
+
+<h4 id="GetClasses"></h4>
+
+#### <code>Function GetClasses : ClassInfo[] ()</code>
 
 Returns an array of all reflected classes.
 
 #### See also
 
 - [GetClass](#GetClass)
-- [ClassInfo](#ClassInfo)
+- [ClassInfo](Class-reflection.ClassInfo)
 
-<h3 id="GetConst">
+<h4 id="GetConst"></h4>
 
-<code>Function GetConst : [ConstInfo](Class-reflection.ConstInfo) ( name:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function GetConst : [ConstInfo](Class-reflection.ConstInfo) ( name:[String](Class-monkey.lang.String) )</code>
 
 Returns the ConstInfo object with the given name, or Null if no object is found.
 
 #### See also
 
 - [GetConsts](#GetConsts)
-- [ConstInfo](#ConstInfo)
+- [ConstInfo](Class-reflection.ConstInfo)
 
-<h3 id="GetConsts">
+<h4 id="GetConsts"></h4>
 
-<code>Function GetConsts : ConstInfo[] ()</code>
-</h3>
+#### <code>Function GetConsts : ConstInfo[] ()</code>
 
 Returns an array of all consts declared at module scope.
 
 #### See also
 
 - [GetConst](#GetConst)
-- [ConstInfo](#ConstInfo)
+- [ConstInfo](Class-reflection.ConstInfo)
 
-<h3 id="GetFunction">
+<h4 id="GetFunction"></h4>
 
-<code>Function GetFunction : [FunctionInfo](Class-reflection.FunctionInfo) ( name:[String](Class-monkey.lang.String), argTypes:[ClassInfo](Class-reflection.ClassInfo) )</code>
-</h3>
+#### <code>Function GetFunction : [FunctionInfo](Class-reflection.FunctionInfo) ( name:[String](Class-monkey.lang.String), argTypes:[ClassInfo](Class-reflection.ClassInfo) )</code>
 
 Returns the FunctionInfo object with the given name and parameter types, or Null if no object is found.
 
 #### See also
 
 - [GetFunctions](#GetFunctions)
-- [FunctionInfo](#FunctionInfo)
+- [FunctionInfo](Class-reflection.FunctionInfo)
 
-<h3 id="GetFunctions">
+<h4 id="GetFunctions"></h4>
 
-<code>Function GetFunctions : FunctionInfo[] ()</code>
-</h3>
+#### <code>Function GetFunctions : FunctionInfo[] ()</code>
 
 Returns an array of all reflected functions.
 
 #### See also
 
 - [GetFunction](#GetFunction)
-- [FunctionInfo](#FunctionInfo)
+- [FunctionInfo](Class-reflection.FunctionInfo)
 
-<h3 id="GetGlobal">
+<h4 id="GetGlobal"></h4>
 
-<code>Function GetGlobal : [GlobalInfo](Class-reflection.GlobalInfo) ( name:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function GetGlobal : [GlobalInfo](Class-reflection.GlobalInfo) ( name:[String](Class-monkey.lang.String) )</code>
 
 Returns the GlobalInfo object with the given name, or Null if no object is found.
 
 #### See also
 
 - [GetGlobals](#GetGlobals)
-- [GlobalInfo](#GlobalInfo)
+- [GlobalInfo](Class-reflection.GlobalInfo)
 
-<h3 id="GetGlobals">
+<h4 id="GetGlobals"></h4>
 
-<code>Function GetGlobals : GlobalInfo[] ()</code>
-</h3>
+#### <code>Function GetGlobals : GlobalInfo[] ()</code>
 
 Returns an array of all reflected globals.
 
 #### See also
 
 - [GetGlobal](#GetGlobal)
-- [GlobalInfo](#GlobalInfo)
+- [GlobalInfo](Class-reflection.GlobalInfo)
 
-<h3 id="IntClass">
+<h4 id="IntClass"></h4>
 
-<code>Function IntClass : [ClassInfo](Class-reflection.ClassInfo) ()</code>
-</h3>
+#### <code>Function IntClass : [ClassInfo](Class-reflection.ClassInfo) ()</code>
 
 Returns the class of an 'int'.
 
 This is actually the class of the objects used to box ints, since ints aren't objects and therefore don't have a class.
 
-<h3 id="StringClass">
+<h4 id="StringClass"></h4>
 
-<code>Function StringClass : [ClassInfo](Class-reflection.ClassInfo) ()</code>
-</h3>
+#### <code>Function StringClass : [ClassInfo](Class-reflection.ClassInfo) ()</code>
 
 Returns the class of a 'string'.
 
 This is actually the class of the objects used to box strings, since strings aren't objects and therefore don't have a class.
 
-<h3 id="UnboxBool">
+<h4 id="UnboxBool"></h4>
 
-<code>Function UnboxBool : [Bool](Type-Bool) ( box:[Object](Class-monkey.lang.Object) )</code>
-</h3>
+#### <code>Function UnboxBool : [Bool](Type-Bool) ( box:[Object](Class-monkey.lang.Object) )</code>
 
 Unboxes a bool. The box must have been previously created with BoxBool.
 
@@ -402,10 +383,9 @@ Unboxes a bool. The box must have been previously created with BoxBool.
 
 - [BoxBool](#BoxBool)
 
-<h3 id="UnboxFloat">
+<h4 id="UnboxFloat"></h4>
 
-<code>Function UnboxFloat : [Float](Type-Float) ( box:[Object](Class-monkey.lang.Object) )</code>
-</h3>
+#### <code>Function UnboxFloat : [Float](Type-Float) ( box:[Object](Class-monkey.lang.Object) )</code>
 
 Unboxes a float. The box must have been previously created with BoxFloat.
 
@@ -413,10 +393,9 @@ Unboxes a float. The box must have been previously created with BoxFloat.
 
 - [BoxFloat](#BoxFloat)
 
-<h3 id="UnboxInt">
+<h4 id="UnboxInt"></h4>
 
-<code>Function UnboxInt : [Int](Type-Int) ( box:[Object](Class-monkey.lang.Object) )</code>
-</h3>
+#### <code>Function UnboxInt : [Int](Type-Int) ( box:[Object](Class-monkey.lang.Object) )</code>
 
 Unboxes an int. The box must have been previously created with BoxInt.
 
@@ -424,10 +403,9 @@ Unboxes an int. The box must have been previously created with BoxInt.
 
 - [BoxInt](#BoxInt)
 
-<h3 id="UnboxString">
+<h4 id="UnboxString"></h4>
 
-<code>Function UnboxString : [String](Class-monkey.lang.String) ( box:[Object](Class-monkey.lang.Object) )</code>
-</h3>
+#### <code>Function UnboxString : [String](Class-monkey.lang.String) ( box:[Object](Class-monkey.lang.Object) )</code>
 
 Unboxes a string. The box must have been previously created with BoxString.
 

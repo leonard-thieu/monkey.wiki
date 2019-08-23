@@ -13,7 +13,7 @@ Continue can be used to jump directly to the next iteration of a loop without ex
 - [For](Keyword-For)
 - [While](Keyword-While)
 - [Repeat](Keyword-Repeat)
-- [Statements](Monkey-language-reference)
+- [Statements](Monkey-language-reference#statements)
 
 ## Examples
 

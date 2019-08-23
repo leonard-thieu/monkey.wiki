@@ -78,17 +78,15 @@ End
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ()</code>
-</h3>
+#### <code>Method New ()</code>
 
 Creates a new HttpRequest object.
 
-<h3 id="New(2)">
+<h4 id="New(2)"></h4>
 
-<code>Method New ( requestMethod:[String](Class-monkey.lang.String), url:[String](Class-monkey.lang.String), onComplete:[IOnHttpRequestComplete](Interface-brl.httprequest.IOnHttpRequestComplete) )</code>
-</h3>
+#### <code>Method New ( requestMethod:[String](Class-monkey.lang.String), url:[String](Class-monkey.lang.String), onComplete:[IOnHttpRequestComplete](Interface-brl.httprequest.IOnHttpRequestComplete) )</code>
 
 Creates a new http request object and opens it.
 
@@ -100,17 +98,15 @@ The **requestMethod** parameter should be GET, HEAD, POST, PUT, DELETE or any ht
 
 ## Method Documentation
 
-<h3 id="BytesReceived">
+<h4 id="BytesReceived"></h4>
 
-<code>Method BytesReceived : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method BytesReceived : [Int](Type-Int) ()</code>
 
 Returns the total number of bytes received.
 
-<h3 id="Open">
+<h4 id="Open"></h4>
 
-<code>Method Open : [Void](Return-type-Void) ( requestMethod:[String](Class-monkey.lang.String), url:[String](Class-monkey.lang.String), onComplete:[IOnHttpRequestComplete](Interface-brl.httprequest.IOnHttpRequestComplete) )</code>
-</h3>
+#### <code>Method Open : [Void](Return-type-Void) ( requestMethod:[String](Class-monkey.lang.String), url:[String](Class-monkey.lang.String), onComplete:[IOnHttpRequestComplete](Interface-brl.httprequest.IOnHttpRequestComplete) )</code>
 
 Opens an http request.
 
@@ -118,49 +114,44 @@ This effectively 'resets' the internal state of the http request.
 
 The **requestMethod** parameter should be GET, HEAD, POST, PUT, DELETE or any http method recognized by the server.
 
-<h3 id="ResponseText">
+<h4 id="ResponseText"></h4>
 
-<code>Method ResponseText : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method ResponseText : [String](Class-monkey.lang.String) ()</code>
 
 The response text returned by the server once the request has completed.
 
-<h3 id="Send">
+<h4 id="Send"></h4>
 
-<code>Method Send : [Void](Return-type-Void) ()</code>
-</h3>
+#### <code>Method Send : [Void](Return-type-Void) ()</code>
 
 Sends an http request.
 
 Once complete, the OnHttpRequestComplete method of the IOnHttpRequestComplete object passed to the construtor will be called.
 
-Your application must continously call [UpdateAsyncEvents](#UpdateAsyncEvents) at regular intervals (for example, once per OnUpdate) while an http request operation is in progress.
+Your application must continously call [UpdateAsyncEvents](Module-brl.asyncevent#UpdateAsyncEvents) at regular intervals (for example, once per OnUpdate) while an http request operation is in progress.
 
-<h3 id="Send(2)">
+<h4 id="Send(2)"></h4>
 
-<code>Method Send : [Void](Return-type-Void) ( data:[String](Class-monkey.lang.String), mimeType:[String](Class-monkey.lang.String), encoding:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method Send : [Void](Return-type-Void) ( data:[String](Class-monkey.lang.String), mimeType:[String](Class-monkey.lang.String), encoding:[String](Class-monkey.lang.String) )</code>
 
 Sends an http request with data.
 
 Send sets the request's Content-Length header to the encoded length of **data**.
 
-If **mimeType** is not an empty string, Send also sets the request **Content**-Type header.
+If **mimeType** is not an empty string, Send also sets the request **Content-Type** header.
 
 Once complete, the OnHttpRequestComplete method of the IOnHttpRequestComplete object passed to the construtor will be called.
 
-Your application must continously call [UpdateAsyncEvents](#UpdateAsyncEvents) at regular intervals (for example, once per OnUpdate) while an http request operation is in progress for it to complete.
+Your application must continously call [UpdateAsyncEvents](Module-brl.asyncevent#UpdateAsyncEvents) at regular intervals (for example, once per OnUpdate) while an http request operation is in progress for it to complete.
 
-<h3 id="SetHeader">
+<h4 id="SetHeader"></h4>
 
-<code>Method SetHeader : [Void](Return-type-Void) ( name:[String](Class-monkey.lang.String), value:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method SetHeader : [Void](Return-type-Void) ( name:[String](Class-monkey.lang.String), value:[String](Class-monkey.lang.String) )</code>
 
 Sets an http request header option.
 
-<h3 id="Status">
+<h4 id="Status"></h4>
 
-<code>Method Status : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Status : [Int](Type-Int) ()</code>
 
 The status returned by the server once the request has completed.

@@ -51,40 +51,35 @@ This connection between elements is achieved using separate Node objects (there 
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ()</code>
-</h3>
+#### <code>Method New ()</code>
 
 Creates a new, initially empty list object.
 
-<h3 id="New(2)">
+<h4 id="New(2)"></h4>
 
-<code>Method New ( data:T )</code>
-</h3>
+#### <code>Method New ( data:T )</code>
 
 Creates a new list object initialized with an array of values.
 
 ## Method Documentation
 
-<h3 id="AddFirst">
+<h4 id="AddFirst"></h4>
 
-<code>Method AddFirst : [Node](Class-monkey.list.Node) ( data:T )</code>
-</h3>
+#### <code>Method AddFirst : [Node](Class-monkey.list.Node) ( data:T )</code>
 
 Adds a value at the start of the list.
 
-<h3 id="AddLast">
+<h4 id="AddLast"></h4>
 
-<code>Method AddLast : [Node](Class-monkey.list.Node) ( data:T )</code>
-</h3>
+#### <code>Method AddLast : [Node](Class-monkey.list.Node) ( data:T )</code>
 
 Adds a value at the end of the list.
 
-<h3 id="Backwards">
+<h4 id="Backwards"></h4>
 
-<code>Method Backwards : [Object](Class-monkey.lang.Object) ()</code>
-</h3>
+#### <code>Method Backwards : [Object](Class-monkey.lang.Object) ()</code>
 
 Returns an object that may be used to iterate backwards through the list with a For EachIn loop.
 
@@ -117,17 +112,15 @@ Function Main()
 End
 ```
 
-<h3 id="Clear">
+<h4 id="Clear"></h4>
 
-<code>Method Clear : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Clear : [Int](Type-Int) ()</code>
 
 Removes all the elements from the list.
 
-<h3 id="Compare">
+<h4 id="Compare"></h4>
 
-<code>Method Compare : [Int](Type-Int) ( lhs:T, rhs:T )</code>
-</h3>
+#### <code>Method Compare : [Int](Type-Int) ( lhs:T, rhs:T )</code>
 
 This method is used by the [Sort](#Sort) method to compare elements.
 
@@ -135,10 +128,9 @@ This method must return a negative value if **lhs** \< **rhs**, a positive value
 
 By default, this method simply generates a runtime error. Extending classes should implement this method if they want to support [Sort](#Sort).
 
-<h3 id="Contains">
+<h4 id="Contains"></h4>
 
-<code>Method Contains : [Bool](Type-Bool) ( value:T )</code>
-</h3>
+#### <code>Method Contains : [Bool](Type-Bool) ( value:T )</code>
 
 Returns true if list contains **value**.
 
@@ -146,120 +138,105 @@ Returns true if list contains **value**.
 
 - [Equals](#Equals)
 
-<h3 id="Count">
+<h4 id="Count"></h4>
 
-<code>Method Count : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Count : [Int](Type-Int) ()</code>
 
 Returns the number of elements in the list.
 
 Note that this method takes time proportional to the number of elements in the list.
 
-<h3 id="Equals">
+<h4 id="Equals"></h4>
 
-<code>Method Equals : [Bool](Type-Bool) ( lhs:T, rhs:T )</code>
-</h3>
+#### <code>Method Equals : [Bool](Type-Bool) ( lhs:T, rhs:T )</code>
 
 This method is used by the [Contains](#Contains), [RemoveFirst](#RemoveFirst(2)), [RemoveLast](#RemoveLast(2)) and [RemoveEach](#RemoveEach) methods to determine element equality.
 
 By default, this method compares **lhs** and **rhs** using the '=' operator. Extending classes may override this method to provide their own equality test.
 
-<h3 id="Find">
+<h4 id="Find"></h4>
 
-<code>Method Find : [Node](Class-monkey.list.Node) ( value:T )</code>
-</h3>
+#### <code>Method Find : [Node](Class-monkey.list.Node) ( value:T )</code>
 
 Finds the node containing the first element in the list equal to **value**.
 
 If no matching node is found, Null is returned.
 
-<h3 id="FindLast">
+<h4 id="FindLast"></h4>
 
-<code>Method FindLast : [Node](Class-monkey.list.Node) ( value:T )</code>
-</h3>
+#### <code>Method FindLast : [Node](Class-monkey.list.Node) ( value:T )</code>
 
 Finds the node containing the last element in the list equal to **value**.
 
 If no matching node is found, Null is returned.
 
-<h3 id="First">
+<h4 id="First"></h4>
 
-<code>Method First : T ()</code>
-</h3>
+#### <code>Method First : T ()</code>
 
 Returns the first element in the list.
 
 Using this method on an empty list will cause a runtime error in debug mode, and undefined behavior in release mode.
 
-<h3 id="FirstNode">
+<h4 id="FirstNode"></h4>
 
-<code>Method FirstNode : [Node](Class-monkey.list.Node) ()</code>
-</h3>
+#### <code>Method FirstNode : [Node](Class-monkey.list.Node) ()</code>
 
 Return the first node in the list, or Null if the list is empty.
 
-<h3 id="InsertAfter">
+<h4 id="InsertAfter"></h4>
 
-<code>Method InsertAfter : [Node](Class-monkey.list.Node) ( where:T, data:T )</code>
-</h3>
+#### <code>Method InsertAfter : [Node](Class-monkey.list.Node) ( where:T, data:T )</code>
 
 Inserts **data** after the first element in the list equal to **where**.
 
-<h3 id="InsertAfterEach">
+<h4 id="InsertAfterEach"></h4>
 
-<code>Method InsertAfterEach : [Void](Return-type-Void) ( where:T, data:T )</code>
-</h3>
+#### <code>Method InsertAfterEach : [Void](Return-type-Void) ( where:T, data:T )</code>
 
 Inserts **data** after each element in the list equal to **where**.
 
-<h3 id="InsertBefore">
+<h4 id="InsertBefore"></h4>
 
-<code>Method InsertBefore : [Node](Class-monkey.list.Node) ( where:T, data:T )</code>
-</h3>
+#### <code>Method InsertBefore : [Node](Class-monkey.list.Node) ( where:T, data:T )</code>
 
 Inserts **data** before the first element in the list equal to **where**.
 
-<h3 id="InsertBeforeEach">
+<h4 id="InsertBeforeEach"></h4>
 
-<code>Method InsertBeforeEach : [Void](Return-type-Void) ( where:T, data:T )</code>
-</h3>
+#### <code>Method InsertBeforeEach : [Void](Return-type-Void) ( where:T, data:T )</code>
 
 Inserts **data** before each element in the list equal to **where**.
 
-<h3 id="IsEmpty">
+<h4 id="IsEmpty"></h4>
 
-<code>Method IsEmpty : [Bool](Type-Bool) ()</code>
-</h3>
+#### <code>Method IsEmpty : [Bool](Type-Bool) ()</code>
 
 Return True if the list is empty, else False.
 
-<h3 id="Last">
+<h4 id="Last"></h4>
 
-<code>Method Last : T ()</code>
-</h3>
+#### <code>Method Last : T ()</code>
 
 Returns the last element in the list.
 
 Using this method on an empty list will cause a runtime error in debug mode, and undefined behavior in release mode.
 
-<h3 id="LastNode">
+<h4 id="LastNode"></h4>
 
-<code>Method LastNode : [Node](Class-monkey.list.Node) ()</code>
-</h3>
+#### <code>Method LastNode : [Node](Class-monkey.list.Node) ()</code>
 
 Returns the last node in the last, or Null if the list is empty.
 
-<h3 id="ObjectEnumerator">
+<h4 id="ObjectEnumerator"></h4>
 
-<code>Method ObjectEnumerator : [Object](Class-monkey.lang.Object) ()</code>
-</h3>
+#### <code>Method ObjectEnumerator : [Object](Class-monkey.lang.Object) ()</code>
 
 Returns an object enumerator for use with For Eachin loops.
 
-<h3 id="RemoveEach">
+<h4 id="RemoveEach"></h4>
 
-<code>Method RemoveEach : [Int](Type-Int) ( value:T )</code>
-</h3>
+#### <code>Method RemoveEach : [Int](Type-Int) ( value:T )</code>
 
 Finds and removes each element in the list equal to **value**.
 
@@ -267,19 +244,17 @@ Finds and removes each element in the list equal to **value**.
 
 - [Equals](#Equals)
 
-<h3 id="RemoveFirst">
+<h4 id="RemoveFirst"></h4>
 
-<code>Method RemoveFirst : T ()</code>
-</h3>
+#### <code>Method RemoveFirst : T ()</code>
 
 Removes the first value in the list and returns it.
 
 Using this method on an empty list will cause a runtime error in debug mode, and undefined behavior in release mode.
 
-<h3 id="RemoveFirst(2)">
+<h4 id="RemoveFirst(2)"></h4>
 
-<code>Method RemoveFirst : [Void](Return-type-Void) ( value:T )</code>
-</h3>
+#### <code>Method RemoveFirst : [Void](Return-type-Void) ( value:T )</code>
 
 Finds and removes the first element in the list equal to **value**.
 
@@ -287,19 +262,17 @@ Finds and removes the first element in the list equal to **value**.
 
 - [Equals](#Equals)
 
-<h3 id="RemoveLast">
+<h4 id="RemoveLast"></h4>
 
-<code>Method RemoveLast : T ()</code>
-</h3>
+#### <code>Method RemoveLast : T ()</code>
 
 Removes the last value in the list and returns it.
 
 Using this method on an empty list will cause a runtime error in debug mode, and undefined behavior in release mode.
 
-<h3 id="RemoveLast(2)">
+<h4 id="RemoveLast(2)"></h4>
 
-<code>Method RemoveLast : [Void](Return-type-Void) ( value:T )</code>
-</h3>
+#### <code>Method RemoveLast : [Void](Return-type-Void) ( value:T )</code>
 
 Finds and removes the last element in the list equal to **value**.
 
@@ -307,18 +280,16 @@ Finds and removes the last element in the list equal to **value**.
 
 - [Equals](#Equals)
 
-<h3 id="Sort">
+<h4 id="Sort"></h4>
 
-<code>Method Sort : [Int](Type-Int) ( ascending:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Sort : [Int](Type-Int) ( ascending:[Int](Type-Int) )</code>
 
 Sorts the list into ascending or descending order.
 
 The list must implement the Compare method.
 
-<h3 id="ToArray">
+<h4 id="ToArray"></h4>
 
-<code>Method ToArray : T[] ()</code>
-</h3>
+#### <code>Method ToArray : T[] ()</code>
 
 Converts the list to an array of values.

@@ -1,3 +1,3 @@
 ## Classes
 
-- <code>[Pool](Class-brl.pool.Pool)</code>
+- <code>[Pool](Class-brl.pool.Pool˂T˃)</code>

@@ -8,14 +8,12 @@
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ( json:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Method New ( json:[String](Class-monkey.lang.String) )</code>
 
 ## Method Documentation
 
-<h3 id="ParseValue">
+<h4 id="ParseValue"></h4>
 
-<code>Method ParseValue : [JsonValue](Class-brl.json.JsonValue) ()</code>
-</h3>
+#### <code>Method ParseValue : [JsonValue](Class-brl.json.JsonValue) ()</code>

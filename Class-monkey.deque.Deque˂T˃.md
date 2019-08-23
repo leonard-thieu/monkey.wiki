@@ -38,49 +38,43 @@ This means it can be used as either a FIFO or LIFO/FILO queue.
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ()</code>
-</h3>
+#### <code>Method New ()</code>
 
 Creates a new empty deque.
 
-<h3 id="New(2)">
+<h4 id="New(2)"></h4>
 
-<code>Method New ( data:T )</code>
-</h3>
+#### <code>Method New ( data:T )</code>
 
 Creates a new deque containing the elements of **data**.
 
 ## Property Documentation
 
-<h3 id="IsEmpty">
+<h4 id="IsEmpty"></h4>
 
-<code>Method IsEmpty : [Bool](Type-Bool) ()</code>
-</h3>
+#### <code>Method IsEmpty : [Bool](Type-Bool) ()</code>
 
 Returns true if the deque is empty.
 
-<h3 id="Length">
+<h4 id="Length"></h4>
 
-<code>Method Length : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Length : [Int](Type-Int) ()</code>
 
 Returns the number of items in the deque.
 
 ## Method Documentation
 
-<h3 id="Clear">
+<h4 id="Clear"></h4>
 
-<code>Method Clear : [Void](Return-type-Void) ()</code>
-</h3>
+#### <code>Method Clear : [Void](Return-type-Void) ()</code>
 
 Removes all items from the deque.
 
-<h3 id="Get">
+<h4 id="Get"></h4>
 
-<code>Method Get : T ( index:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method Get : T ( index:[Int](Type-Int) )</code>
 
 Returns an item at the given index from the deque.
 
@@ -88,49 +82,43 @@ The first item in the deck is at index 0, the last is at index Length-1.
 
 If the deque is empty, a runtime error occurs.
 
-<h3 id="ObjectEnumerator">
+<h4 id="ObjectEnumerator"></h4>
 
-<code>Method ObjectEnumerator : [Object](Class-monkey.lang.Object) ()</code>
-</h3>
+#### <code>Method ObjectEnumerator : [Object](Class-monkey.lang.Object) ()</code>
 
 Returns an object enumerator for use with For Eachin loops.
 
-<h3 id="PopFirst">
+<h4 id="PopFirst"></h4>
 
-<code>Method PopFirst : T ()</code>
-</h3>
+#### <code>Method PopFirst : T ()</code>
 
 Removes an item from the beginning of the deque.
 
 If the deque is empty, a runtime error occurs.
 
-<h3 id="PopLast">
+<h4 id="PopLast"></h4>
 
-<code>Method PopLast : T ()</code>
-</h3>
+#### <code>Method PopLast : T ()</code>
 
 Removes an item from the end of the deque.
 
 If the deque is empty, a runtime error occurs.
 
-<h3 id="PushFirst">
+<h4 id="PushFirst"></h4>
 
-<code>Method PushFirst : [Void](Return-type-Void) ( value:T )</code>
-</h3>
+#### <code>Method PushFirst : [Void](Return-type-Void) ( value:T )</code>
 
 Adds an item to the beginning of the deque.
 
-<h3 id="PushLast">
+<h4 id="PushLast"></h4>
 
-<code>Method PushLast : [Void](Return-type-Void) ( value:T )</code>
-</h3>
+#### <code>Method PushLast : [Void](Return-type-Void) ( value:T )</code>
 
 Adds an item to the end of the deque.
 
-<h3 id="Set">
+<h4 id="Set"></h4>
 
-<code>Method Set : [Void](Return-type-Void) ( index:[Int](Type-Int), value:T )</code>
-</h3>
+#### <code>Method Set : [Void](Return-type-Void) ( index:[Int](Type-Int), value:T )</code>
 
 Sets an item at the given index.
 
@@ -138,9 +126,8 @@ The first item in the deck is at index 0, the last is at index Length-1.
 
 If the deque is empty, a runtime error occurs.
 
-<h3 id="ToArray">
+<h4 id="ToArray"></h4>
 
-<code>Method ToArray : T[] ()</code>
-</h3>
+#### <code>Method ToArray : T[] ()</code>
 
 Converts the deque to an array.

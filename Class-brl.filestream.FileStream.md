@@ -14,10 +14,9 @@ A filestream allows you to read/write data from/to a file.
 
 ## Function Documentation
 
-<h3 id="Open">
+<h4 id="Open"></h4>
 
-<code>Function Open : [FileStream](Class-brl.filestream.FileStream) ( path:[String](Class-monkey.lang.String), mode:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function Open : [FileStream](Class-brl.filestream.FileStream) ( path:[String](Class-monkey.lang.String), mode:[String](Class-monkey.lang.String) )</code>
 
 Opens a new filestream. The **mode** parameter should be one of the following:
 

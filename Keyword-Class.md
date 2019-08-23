@@ -23,7 +23,7 @@ Please see the Classes section of the monkey language reference for more informa
 - [Field](Keyword-Field)
 - [Function](Keyword-Function)
 - [Interface](Keyword-Interface)
-- [Classes](Monkey-language-reference)
+- [Classes](Monkey-language-reference#classes)
 
 ## Examples
 

@@ -14,7 +14,6 @@ StringSet is a convenience class for managing sets of strings.
 
 ## Constructor Documentation
 
-<h3 id="New">
+<h4 id="New"></h4>
 
-<code>Method New ()</code>
-</h3>
+#### <code>Method New ()</code>

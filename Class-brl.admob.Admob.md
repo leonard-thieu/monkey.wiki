@@ -74,10 +74,9 @@ End
 ```
 ## Method Documentation
 
-<h3 id="AdViewHeight">
+<h4 id="AdViewHeight"></h4>
 
-<code>Method AdViewHeight : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method AdViewHeight : [Int](Type-Int) ()</code>
 
 Returns the height of the ad view, or 0 if the ad view is hidden.
 
@@ -85,10 +84,9 @@ Returns the height of the ad view, or 0 if the ad view is hidden.
 
 - [AdViewWidth](#AdViewWidth)
 
-<h3 id="AdViewWidth">
+<h4 id="AdViewWidth"></h4>
 
-<code>Method AdViewWidth : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method AdViewWidth : [Int](Type-Int) ()</code>
 
 Returns the width of the ad view, or 0 if the ad view is hidden.
 
@@ -96,10 +94,9 @@ Returns the width of the ad view, or 0 if the ad view is hidden.
 
 - [AdViewHeight](#AdViewHeight)
 
-<h3 id="HideAdView">
+<h4 id="HideAdView"></h4>
 
-<code>Method HideAdView : [Void](Return-type-Void) ()</code>
-</h3>
+#### <code>Method HideAdView : [Void](Return-type-Void) ()</code>
 
 Hides the ad view and disables ads
 
@@ -107,10 +104,9 @@ Hides the ad view and disables ads
 
 - [ShowAdView](#ShowAdView)
 
-<h3 id="ShowAdView">
+<h4 id="ShowAdView"></h4>
 
-<code>Method ShowAdView : [Void](Return-type-Void) ( style:[Int](Type-Int), layout:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method ShowAdView : [Void](Return-type-Void) ( style:[Int](Type-Int), layout:[Int](Type-Int) )</code>
 
 Shows the ad view and enables ads. The **style** and **layout** parameters should be one of the following:
 
@@ -135,9 +131,8 @@ Shows the ad view and enables ads. The **style** and **layout** parameters shoul
 
 ## Function Documentation
 
-<h3 id="GetAdmob">
+<h4 id="GetAdmob"></h4>
 
-<code>Function GetAdmob : [Admob](Class-brl.admob.Admob) ()</code>
-</h3>
+#### <code>Function GetAdmob : [Admob](Class-brl.admob.Admob) ()</code>
 
 Get the global Admob object.

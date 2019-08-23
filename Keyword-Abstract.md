@@ -14,7 +14,7 @@ The Abstract keyword declares that a method must be implemented by extending cla
 
 - [Method](Keyword-Method)
 - [Property](Keyword-Property)
-- [Methods](Monkey-language-reference)
+- [Methods](Monkey-language-reference#methods)
 
 ## Examples
 

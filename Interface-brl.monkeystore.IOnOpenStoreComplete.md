@@ -4,18 +4,18 @@
 
 ## Method Documentation
 
-<h3 id="OnOpenStoreComplete">
+<h4 id="OnOpenStoreComplete"></h4>
 
-<code>Method OnOpenStoreComplete : [Void](Return-type-Void) ( result:[Int](Type-Int), interrupted:[Product](Class-brl.monkeystore.Product) )</code>
-</h3>
+#### <code>Method OnOpenStoreComplete : [Void](Return-type-Void) ( result:[Int](Type-Int), interrupted:[Product](Class-brl.monkeystore.Product) )</code>
 
 Called when the store has finished opening.
 
 **result** can be one of:
 
-| Result | Description
-| -1 | Fatal error
-| 0 | Success
+| Result | Description |
+| --- | --- |
+| -1 | Fatal error |
+| 0 | Success |
 
 **interrupted** is an array of interrupted consumable purchases.
 

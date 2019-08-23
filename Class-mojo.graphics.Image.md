@@ -28,7 +28,7 @@ An image is a rectangular area of pixels, loaded from an image file with LoadIma
 
 An image is a rectangular area of pixels, loaded from an image file with LoadImage or grabbed from another image with GrabImage.
 
-Image can be created using [LoadImage](#LoadImage) and drawn with [DrawImage](#DrawImage) or [DrawImageRect](#DrawImageRect).
+Image can be created using [LoadImage](Module-mojo.graphics#LoadImage) and drawn with [DrawImage](Module-mojo.graphics#DrawImage) or [DrawImageRect](Module-mojo.graphics#DrawImageRect).
 
 Images have a width, a height and a handle. A handle is a 'local origin' which allows you to control the centre point of an image when drawing it.
 
@@ -42,57 +42,54 @@ Import note: When creating an image atlas or an image containing multiple animat
 
 ## Global Documentation
 
-<h3 id="DefaultFlags : Int">
+<h3 id="DefaultFlags">
 
-<code>Global DefaultFlags : Int : DefaultFlags : Int</code>
+<code>Global DefaultFlags : Int</code>
 </h3>
 
 The image flags used by default when an image is loaded or grabbed.
 
 Image flags can be one of:
 
-| Flags | Meaning
-| Image.MidHandle | The image should be automatically handled by its centre once created.
-| Image.XPadding | Each image frame includes a one pixel padding border to the left and to the right.
-| Image.YPadding | Each image frame includes a one pixel padding border above and below.
-| Image.XYPadding | Indicates both XPadding and YPadding.
+| Flags | Meaning |
+| --- | --- |
+| Image.MidHandle | The image should be automatically handled by its centre once created. |
+| Image.XPadding | Each image frame includes a one pixel padding border to the left and to the right. |
+| Image.YPadding | Each image frame includes a one pixel padding border above and below. |
+| Image.XYPadding | Indicates both XPadding and YPadding. |
 
 DefaultFlags is initially 0.
 
 #### See also
 
-- [LoadImage](#LoadImage)
+- [LoadImage](Module-mojo.graphics#LoadImage)
 - [GrabImage](#GrabImage)
 
 ## Method Documentation
 
-<h3 id="Discard">
+<h4 id="Discard"></h4>
 
-<code>Method Discard : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Discard : [Int](Type-Int) ()</code>
 
 Discard any underlying resources associated with the image.
 
 This isn't normally necessary because automatic memory management will eventually take care of this for you. However, on devices with limited resources this may which to do this manually.
 
-<h3 id="Flags">
+<h4 id="Flags"></h4>
 
-<code>Method Flags : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Flags : [Int](Type-Int) ()</code>
 
 Returns the flags used to create the image.
 
-<h3 id="Frames">
+<h4 id="Frames"></h4>
 
-<code>Method Frames : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Frames : [Int](Type-Int) ()</code>
 
 Returns the number of frames in the image.
 
-<h3 id="GrabImage">
+<h4 id="GrabImage"></h4>
 
-<code>Method GrabImage : [Image](Class-mojo.graphics.Image) ( x:[Int](Type-Int), y:[Int](Type-Int), width:[Int](Type-Int), height:[Int](Type-Int), frames:[Int](Type-Int), flags:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method GrabImage : [Image](Class-mojo.graphics.Image) ( x:[Int](Type-Int), y:[Int](Type-Int), width:[Int](Type-Int), height:[Int](Type-Int), frames:[Int](Type-Int), flags:[Int](Type-Int) )</code>
 
 GrabImage creates a new image by 'grabbing' a rectangular region of the current image.
 
@@ -104,10 +101,9 @@ Note that if image flags includes any padding, then the specified rectangle incl
 
 - [DefaultFlags](#DefaultFlags)
 
-<h3 id="HandleX">
+<h4 id="HandleX"></h4>
 
-<code>Method HandleX : [Float](Type-Float) ()</code>
-</h3>
+#### <code>Method HandleX : [Float](Type-Float) ()</code>
 
 Returns the x coordinate of the current image's handle.
 
@@ -116,10 +112,9 @@ Returns the x coordinate of the current image's handle.
 - [SetHandle](#SetHandle)
 - [HandleY](#HandleY)
 
-<h3 id="HandleY">
+<h4 id="HandleY"></h4>
 
-<code>Method HandleY : [Float](Type-Float) ()</code>
-</h3>
+#### <code>Method HandleY : [Float](Type-Float) ()</code>
 
 Returns the y coordinate of the current image's handle.
 
@@ -128,10 +123,9 @@ Returns the y coordinate of the current image's handle.
 - [SetHandle](#SetHandle)
 - [HandleX](#HandleX)
 
-<h3 id="Height">
+<h4 id="Height"></h4>
 
-<code>Method Height : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Height : [Int](Type-Int) ()</code>
 
 Returns the height of the image, in pixels.
 
@@ -139,10 +133,9 @@ Returns the height of the image, in pixels.
 
 - [Width](#Width)
 
-<h3 id="SetHandle">
+<h4 id="SetHandle"></h4>
 
-<code>Method SetHandle : [Int](Type-Int) ( tx:[Float](Type-Float), ty:[Float](Type-Float) )</code>
-</h3>
+#### <code>Method SetHandle : [Int](Type-Int) ( tx:[Float](Type-Float), ty:[Float](Type-Float) )</code>
 
 Sets the image offset handle for this image. The handle is a 2D offset subtracted from the x,y coordinates of the image when it is drawn.
 
@@ -157,10 +150,9 @@ The image handle is subtracted before rotation and scale are applied providing a
 - [HandleX](#HandleX)
 - [HandleY](#HandleY)
 
-<h3 id="Width">
+<h4 id="Width"></h4>
 
-<code>Method Width : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method Width : [Int](Type-Int) ()</code>
 
 Returns the width of the image, in pixels.
 
@@ -168,10 +160,9 @@ Returns the width of the image, in pixels.
 
 - [Height](#Height)
 
-<h3 id="WritePixels">
+<h4 id="WritePixels"></h4>
 
-<code>Method WritePixels : [Void](Return-type-Void) ( pixels:[Int](Type-Int), x:[Int](Type-Int), y:[Int](Type-Int), width:[Int](Type-Int), height:[Int](Type-Int), arrayOffset:[Int](Type-Int), arrayPitch:[Int](Type-Int), frame:[Int](Type-Int) )</code>
-</h3>
+#### <code>Method WritePixels : [Void](Return-type-Void) ( pixels:[Int](Type-Int), x:[Int](Type-Int), y:[Int](Type-Int), width:[Int](Type-Int), height:[Int](Type-Int), arrayOffset:[Int](Type-Int), arrayPitch:[Int](Type-Int), frame:[Int](Type-Int) )</code>
 
 Copies a rectangular section of pixels from an int array to the image.
 

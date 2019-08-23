@@ -15,7 +15,7 @@ For further information on Extern, please see the Extern section of the monkey l
 ## See also
 
 - [Public](Directive-Public)
-- [Extern](Monkey-language-reference)
+- [Extern](Monkey-language-reference#external-declarations)
 
 ## Examples
 

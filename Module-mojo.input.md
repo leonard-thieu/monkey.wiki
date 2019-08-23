@@ -36,14 +36,13 @@ The input module allows programs to check for user input from a wide variety of 
 
 The input module uses a 'polling' input model, meaning that your program must continually check (or 'poll') the state of input devices. Polling should be performed during the OnUpdate phase of your program.
 
-Please see the [Key codes](#Key codes) page for a full list of keyboard, mouse and joystick constants.
+Please see the [Key codes](Key-codes) page for a full list of keyboard, mouse and joystick constants.
 
 ## Function Documentation
 
-<h3 id="AccelX">
+<h4 id="AccelX"></h4>
 
-<code>Function AccelX : [Float](Type-Float) ()</code>
-</h3>
+#### <code>Function AccelX : [Float](Type-Float) ()</code>
 
 Returns the x compononent of the acceleration applied to the device, as measured by the device's accelerometer if present.
 
@@ -53,10 +52,9 @@ If the device has no accelerometer, 0 is returned.
 
 Accelerometer functionality is currently only available on the android, html5 and ios targets.
 
-<h3 id="AccelY">
+<h4 id="AccelY"></h4>
 
-<code>Function AccelY : [Float](Type-Float) ()</code>
-</h3>
+#### <code>Function AccelY : [Float](Type-Float) ()</code>
 
 Returns the y compononent of the acceleration applied to the device, as measured by the device's accelerometer if present.
 
@@ -66,10 +64,9 @@ If the device has no accelerometer, 0 is returned.
 
 Accelerometer functionality is currently only available on the andriod, html5 and ios targets.
 
-<h3 id="AccelZ">
+<h4 id="AccelZ"></h4>
 
-<code>Function AccelZ : [Float](Type-Float) ()</code>
-</h3>
+#### <code>Function AccelZ : [Float](Type-Float) ()</code>
 
 Returns the z compononent of the acceleration applied to the device, as measured by the device's accelerometer if present.
 
@@ -79,10 +76,9 @@ If the device has no accelerometer, 0 is returned.
 
 Accelerometer functionality is currently only available on the android,html5 and ios targets.
 
-<h3 id="CountJoysticks">
+<h4 id="CountJoysticks"></h4>
 
-<code>Function CountJoysticks : [Int](Type-Int) ( update:[Bool](Type-Bool) )</code>
-</h3>
+#### <code>Function CountJoysticks : [Int](Type-Int) ( update:[Bool](Type-Bool) )</code>
 
 Returns the number of connected joysticks.
 
@@ -92,10 +88,9 @@ If **update** is true, then the OS is queried to determine the number of joystic
 
 If **update** is false, then CountJoysticks() returns the result of the last OS query. The OS is always queried the first time CountJoysticks is called.
 
-<h3 id="DisableKeyboard">
+<h4 id="DisableKeyboard"></h4>
 
-<code>Function DisableKeyboard : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Function DisableKeyboard : [Int](Type-Int) ()</code>
 
 On the android and ios targets, this function disables the native virtual keyboard. On all other targets, both EnableKeyboard and DisableKeyboard have no effect.
 
@@ -103,10 +98,9 @@ On the android and ios targets, this function disables the native virtual keyboa
 
 - [EnableKeyboard](#EnableKeyboard)
 
-<h3 id="EnableKeyboard">
+<h4 id="EnableKeyboard"></h4>
 
-<code>Function EnableKeyboard : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Function EnableKeyboard : [Int](Type-Int) ()</code>
 
 On the android and ios targets, this function enables the native virtual keyboard. On all other targets, both EnableKeyboard and DisableKeyboard have no effect.
 
@@ -122,10 +116,9 @@ On the XNA XBOX and Windows Phone 7 targets, keyboard support is currently unava
 
 - [DisableKeyboard](#DisableKeyboard)
 
-<h3 id="GetChar">
+<h4 id="GetChar"></h4>
 
-<code>Function GetChar : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Function GetChar : [Int](Type-Int) ()</code>
 
 Returns the character code of the next character in the keyboard character queue, or 0 if no more characters are available. The character is removed from the keyboard character queue.
 
@@ -169,70 +162,69 @@ Function Main()
 End
 ```
 
-<h3 id="JoyDown">
+<h4 id="JoyDown"></h4>
 
-<code>Function JoyDown : [Int](Type-Int) ( button:[Int](Type-Int), unit:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function JoyDown : [Int](Type-Int) ( button:[Int](Type-Int), unit:[Int](Type-Int) )</code>
 
 Return 1 if the specified joystick button is currently held down, else 0.
 
 The button parameter should be one of the following constants:
 
-| Joystick button | Description
-| JOY_A | 'A' on Xbox 360 controller, 'Cross' on PS3
-| JOY_B | 'B' on Xbox 360 controller, 'Circle' on PS3
-| JOY_X | 'X' on XBox 360 controller, 'Square' on PS3
-| JOY_Y | 'Y' on XBox 360 controller, 'Triangle' on PS3
-| JOY_LB | Left shoulder button
-| JOY_RB | Right Shoulder button
-| JOY_BACK | 'Back' on Xbox 360 controller, 'Select' on PS3
-| JOY_START | Start button
-| JOY_LEFT | Directional pad Left button
-| JOY_UP | Directional pad Up button
-| JOY_RIGHT | Directional pad Right button
-| JOY_DOWN | Directional pad Down button
-| JOY_LSB | Left stick button
-| JOY_RSB | Right stick button
-| JOY_MENU | Menu button
+| Joystick button | Description |
+| --- | --- |
+| JOY_A | 'A' on Xbox 360 controller, 'Cross' on PS3 |
+| JOY_B | 'B' on Xbox 360 controller, 'Circle' on PS3 |
+| JOY_X | 'X' on XBox 360 controller, 'Square' on PS3 |
+| JOY_Y | 'Y' on XBox 360 controller, 'Triangle' on PS3 |
+| JOY_LB | Left shoulder button |
+| JOY_RB | Right Shoulder button |
+| JOY_BACK | 'Back' on Xbox 360 controller, 'Select' on PS3 |
+| JOY_START | Start button |
+| JOY_LEFT | Directional pad Left button |
+| JOY_UP | Directional pad Up button |
+| JOY_RIGHT | Directional pad Right button |
+| JOY_DOWN | Directional pad Down button |
+| JOY_LSB | Left stick button |
+| JOY_RSB | Right stick button |
+| JOY_MENU | Menu button |
 
 #### See also
 
 - [JoyHit](#JoyHit)
 
-<h3 id="JoyHit">
+<h4 id="JoyHit"></h4>
 
-<code>Function JoyHit : [Int](Type-Int) ( button:[Int](Type-Int), unit:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function JoyHit : [Int](Type-Int) ( button:[Int](Type-Int), unit:[Int](Type-Int) )</code>
 
 Return the number of times the specified joystick button has been pressed since the last OnUpdate.
 
 The button parameter should be one of the following constants:
 
-| Joystick button | Description
-| JOY_A | 'A' on Xbox 360 controller, 'Cross' on PS3
-| JOY_B | 'B' on Xbox 360 controller, 'Circle' on PS3
-| JOY_X | 'X' on XBox 360 controller, 'Square' on PS3
-| JOY_Y | 'Y' on XBox 360 controller, 'Triangle' on PS3
-| JOY_LB | Left shoulder button
-| JOY_RB | Right Shoulder button
-| JOY_BACK | 'Back' on Xbox 360 controller, 'Select' on PS3
-| JOY_START | Start button
-| JOY_LEFT | Directional pad Left button
-| JOY_UP | Directional pad Up button
-| JOY_RIGHT | Directional pad Right button
-| JOY_DOWN | Directional pad Down button
-| JOY_LSB | Left stick button
-| JOY_RSB | Right stick button
-| JOY_MENU | Menu button
+| Joystick button | Description |
+| --- | --- |
+| JOY_A | 'A' on Xbox 360 controller, 'Cross' on PS3 |
+| JOY_B | 'B' on Xbox 360 controller, 'Circle' on PS3 |
+| JOY_X | 'X' on XBox 360 controller, 'Square' on PS3 |
+| JOY_Y | 'Y' on XBox 360 controller, 'Triangle' on PS3 |
+| JOY_LB | Left shoulder button |
+| JOY_RB | Right Shoulder button |
+| JOY_BACK | 'Back' on Xbox 360 controller, 'Select' on PS3 |
+| JOY_START | Start button |
+| JOY_LEFT | Directional pad Left button |
+| JOY_UP | Directional pad Up button |
+| JOY_RIGHT | Directional pad Right button |
+| JOY_DOWN | Directional pad Down button |
+| JOY_LSB | Left stick button |
+| JOY_RSB | Right stick button |
+| JOY_MENU | Menu button |
 
 #### See also
 
 - [JoyDown](#JoyDown)
 
-<h3 id="JoyX">
+<h4 id="JoyX"></h4>
 
-<code>Function JoyX : [Float](Type-Float) ( index:[Int](Type-Int), unit:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function JoyX : [Float](Type-Float) ( index:[Int](Type-Int), unit:[Int](Type-Int) )</code>
 
 Returns the x, or horizontal, state of a joystick.
 
@@ -242,10 +234,9 @@ In the case of controllers with 2 joysticks, the index parameter should be 0 for
 
 Note: On the XNA target, JoyX, JoyY and JoyZ will all return 0 until a joystick button is pressed. This is to comply with xbox live publishing guidelines that state that it must be possible to use any of the 4 controllers to play a game. Mojo will therefore wait until a button is pressed (usually in response to a 'press button to start' style message on the title page) before deciding which controller is in use.
 
-<h3 id="JoyY">
+<h4 id="JoyY"></h4>
 
-<code>Function JoyY : [Float](Type-Float) ( index:[Int](Type-Int), unit:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function JoyY : [Float](Type-Float) ( index:[Int](Type-Int), unit:[Int](Type-Int) )</code>
 
 Returns the y, or vertical, state of a joystick.
 
@@ -255,10 +246,9 @@ In the case of controllers with 2 joysticks, the index parameter should be 0 for
 
 Note: On the XNA target, JoyX, JoyY and JoyZ will all return 0 until a joystick button is pressed. This is to comply with xbox live publishing guidelines that state that it must be possible to use any of the 4 controllers to play a game. Mojo will therefore wait until a button is pressed (usually in response to a 'press button to start' style message on the title page) before deciding which controller is in use.
 
-<h3 id="JoyZ">
+<h4 id="JoyZ"></h4>
 
-<code>Function JoyZ : [Float](Type-Float) ( index:[Int](Type-Int), unit:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function JoyZ : [Float](Type-Float) ( index:[Int](Type-Int), unit:[Int](Type-Int) )</code>
 
 On Playstation/Xbox style controllers, JoyZ returns the state of the analog shoulder controls.
 
@@ -268,22 +258,20 @@ The index parameter should be 0 for the left handler shoulder control, or 1 for 
 
 Note: On the XNA target, JoyX, JoyY and JoyZ will all return 0 until a joystick button is pressed. This is to comply with xbox live publishing guidelines that state that it must be possible to use any of the 4 controllers to play a game. Mojo will therefore wait until a controller button is pressed (usually in response to a 'press button to start' style message on the title page) before deciding which controller is in use.
 
-<h3 id="KeyDown">
+<h4 id="KeyDown"></h4>
 
-<code>Function KeyDown : [Int](Type-Int) ( key:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function KeyDown : [Int](Type-Int) ( key:[Int](Type-Int) )</code>
 
 Returns 1 if the specified key is currently held down, otherwise 0.
 
 #### See also
 
-- [Key codes](#Key codes)
+- [Key codes](Key-codes)
 - [KeyHit](#KeyHit)
 
-<h3 id="KeyHit">
+<h4 id="KeyHit"></h4>
 
-<code>Function KeyHit : [Int](Type-Int) ( key:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function KeyHit : [Int](Type-Int) ( key:[Int](Type-Int) )</code>
 
 Returns the number of times the specified key has been hit since the last OnUpdate.
 
@@ -325,49 +313,48 @@ End
 
 #### See also
 
-- [Key codes](#Key codes)
+- [Key codes](Key-codes)
 - [KeyDown](#KeyDown)
 
-<h3 id="MouseDown">
+<h4 id="MouseDown"></h4>
 
-<code>Function MouseDown : [Int](Type-Int) ( button:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function MouseDown : [Int](Type-Int) ( button:[Int](Type-Int) )</code>
 
 Returns 1 if the specified mouse button is currently held down, otherwise 0.
 
 The button parameter should be one of:
 
-| Mouse button | Description
-| MOUSE_LEFT | Left mouse button
-| MOUSE_RIGHT | Right mouse button
-| MOUSE_MIDDLE | Middle mouse button
+| Mouse button | Description |
+| --- | --- |
+| MOUSE_LEFT | Left mouse button |
+| MOUSE_RIGHT | Right mouse button |
+| MOUSE_MIDDLE | Middle mouse button |
 
 #### See also
 
 - [MouseHit](#MouseHit)
 
-<h3 id="MouseHit">
+<h4 id="MouseHit"></h4>
 
-<code>Function MouseHit : [Int](Type-Int) ( button:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function MouseHit : [Int](Type-Int) ( button:[Int](Type-Int) )</code>
 
 Returns the number of times the specified mouse button has been pressed since the last OnUpdate.
 
 The button parameter should be one of:
 
-| Mouse button | Description
-| MOUSE_LEFT | Left mouse button
-| MOUSE_RIGHT | Right mouse button
-| MOUSE_MIDDLE | Middle mouse button
+| Mouse button | Description |
+| --- | --- |
+| MOUSE_LEFT | Left mouse button |
+| MOUSE_RIGHT | Right mouse button |
+| MOUSE_MIDDLE | Middle mouse button |
 
 #### See also
 
 - [MouseDown](#MouseDown)
 
-<h3 id="MouseX">
+<h4 id="MouseX"></h4>
 
-<code>Function MouseX : [Float](Type-Float) ()</code>
-</h3>
+#### <code>Function MouseX : [Float](Type-Float) ()</code>
 
 Returns the x coordinate of the mouse pointer.
 
@@ -402,10 +389,9 @@ End
 - [MouseY](#MouseY)
 - [TouchX](#TouchX)
 
-<h3 id="MouseY">
+<h4 id="MouseY"></h4>
 
-<code>Function MouseY : [Float](Type-Float) ()</code>
-</h3>
+#### <code>Function MouseY : [Float](Type-Float) ()</code>
 
 Returns the y coordinate of the mouse pointer.
 
@@ -416,19 +402,17 @@ On devices with a touch screen but no mouse, MouseY will instead return TouchY( 
 - [MouseX](#MouseX)
 - [TouchY](#TouchY)
 
-<h3 id="PeekChar">
+<h4 id="PeekChar"></h4>
 
-<code>Function PeekChar : [Int](Type-Int) ( index:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function PeekChar : [Int](Type-Int) ( index:[Int](Type-Int) )</code>
 
 Returns the character of the character at the specified index in the keyboard character queue. The character is NOT removed from the keyboard character queue.
 
 If there is no character at the specified index, 0 is returned.
 
-<h3 id="TouchDown">
+<h4 id="TouchDown"></h4>
 
-<code>Function TouchDown : [Int](Type-Int) ( index:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function TouchDown : [Int](Type-Int) ( index:[Int](Type-Int) )</code>
 
 Returns 1 if the finger specified by index is currently touching the touchscreen, otherwise 0.
 
@@ -474,10 +458,9 @@ End
 - [TouchHit](#TouchHit)
 - [MouseDown](#MouseDown)
 
-<h3 id="TouchHit">
+<h4 id="TouchHit"></h4>
 
-<code>Function TouchHit : [Int](Type-Int) ( index:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function TouchHit : [Int](Type-Int) ( index:[Int](Type-Int) )</code>
 
 Returns the number of times the specified finger has made contact with the touchscreen since the last OnUpdate.
 
@@ -494,10 +477,9 @@ On devices with a mouse but no touch screen, TouchHit( 0 ) will instead return M
 - [TouchDown](#TouchDown)
 - [MouseHit](#MouseHit)
 
-<h3 id="TouchX">
+<h4 id="TouchX"></h4>
 
-<code>Function TouchX : [Float](Type-Float) ( index:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function TouchX : [Float](Type-Float) ( index:[Int](Type-Int) )</code>
 
 Returns the x coordinate of the finger on a touch screen device.
 
@@ -512,10 +494,9 @@ On devices with a mouse but no touch screen, TouchX( 0 ) will instead return Mou
 - [TouchDown](#TouchDown)
 - [MouseX](#MouseX)
 
-<h3 id="TouchY">
+<h4 id="TouchY"></h4>
 
-<code>Function TouchY : [Float](Type-Float) ( index:[Int](Type-Int) )</code>
-</h3>
+#### <code>Function TouchY : [Float](Type-Float) ( index:[Int](Type-Int) )</code>
 
 Returns the y coordinate of the finger on a touch screen device.
 

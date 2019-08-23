@@ -20,33 +20,29 @@ The lang module contains classes and functions built-in to the monkey language.
 
 ## Function Documentation
 
-<h3 id="DebugLog">
+<h4 id="DebugLog"></h4>
 
-<code>Function DebugLog : [Int](Type-Int) ( message:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function DebugLog : [Int](Type-Int) ( message:[String](Class-monkey.lang.String) )</code>
 
 Writes **message** to the current debug channel.
 
-<h3 id="DebugStop">
+<h4 id="DebugStop"></h4>
 
-<code>Function DebugStop : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Function DebugStop : [Int](Type-Int) ()</code>
 
 Stops program execution.
 
-<h3 id="Error">
+<h4 id="Error"></h4>
 
-<code>Function Error : [Int](Type-Int) ( message:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function Error : [Int](Type-Int) ( message:[String](Class-monkey.lang.String) )</code>
 
 Generates a runtime error message and ends program execution.
 
 If **message** is an empty string, program execution will end but no runtime error message with be generated.
 
-<h3 id="Print">
+<h4 id="Print"></h4>
 
-<code>Function Print : [Int](Type-Int) ( message:[String](Class-monkey.lang.String) )</code>
-</h3>
+#### <code>Function Print : [Int](Type-Int) ( message:[String](Class-monkey.lang.String) )</code>
 
 Prints **message** to the current output channel.
 

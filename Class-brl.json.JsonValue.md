@@ -17,37 +17,32 @@
 
 ## Method Documentation
 
-<h3 id="BoolValue">
+<h4 id="BoolValue"></h4>
 
-<code>Method BoolValue : [Bool](Type-Bool) ()</code>
-</h3>
+#### <code>Method BoolValue : [Bool](Type-Bool) ()</code>
 
 Throws a [JsonError](Class-brl.json.JsonError) if object is not a [JsonBool](Class-brl.json.JsonBool).
 
-<h3 id="FloatValue">
+<h4 id="FloatValue"></h4>
 
-<code>Method FloatValue : [Int](Type-Int) ()</code>
-</h3>
-
-Throws a [JsonError](Class-brl.json.JsonError) if object is not a [JsonNumber](Class-brl.json.JsonNumber).
-
-<h3 id="IntValue">
-
-<code>Method IntValue : [Int](Type-Int) ()</code>
-</h3>
+#### <code>Method FloatValue : [Int](Type-Int) ()</code>
 
 Throws a [JsonError](Class-brl.json.JsonError) if object is not a [JsonNumber](Class-brl.json.JsonNumber).
 
-<h3 id="StringValue">
+<h4 id="IntValue"></h4>
 
-<code>Method StringValue : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method IntValue : [Int](Type-Int) ()</code>
+
+Throws a [JsonError](Class-brl.json.JsonError) if object is not a [JsonNumber](Class-brl.json.JsonNumber).
+
+<h4 id="StringValue"></h4>
+
+#### <code>Method StringValue : [String](Class-monkey.lang.String) ()</code>
 
 Throws a [JsonError](Class-brl.json.JsonError) if object is not a [JsonString](Class-brl.json.JsonString).
 
-<h3 id="ToJson">
+<h4 id="ToJson"></h4>
 
-<code>Method ToJson : [String](Class-monkey.lang.String) ()</code>
-</h3>
+#### <code>Method ToJson : [String](Class-monkey.lang.String) ()</code>
 
 Converts value to a JSON string.

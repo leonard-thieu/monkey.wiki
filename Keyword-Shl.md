@@ -12,7 +12,7 @@ The effect of shifting bits to the left is to exponentially double the value of 
 
 ## See also
 
-- [Expressions](Monkey-language-reference)
+- [Expressions](Monkey-language-reference#expressions)
 
 ## Examples
 

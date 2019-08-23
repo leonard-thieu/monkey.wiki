@@ -1,4 +1,4 @@
-The Throwable class must be extended by all classes that are intended to be used with [Throw](#Throw).
+The Throwable class must be extended by all classes that are intended to be used with [Throw](Keyword-Throw).
 
 ## Extended by
 
@@ -7,7 +7,7 @@ The Throwable class must be extended by all classes that are intended to be used
 
 ## Detailed Discussion
 
-The Throwable class must be extended by all classes that are intended to be used with [Throw](#Throw).
+The Throwable class must be extended by all classes that are intended to be used with [Throw](Keyword-Throw).
 
 The Throwable class currently has no members.
 

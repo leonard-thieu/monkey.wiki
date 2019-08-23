@@ -19,8 +19,8 @@ Please see the Methods section of the monkey language reference for more informa
 - [Property](Keyword-Property)
 - [Abstract](Keyword-Abstract)
 - [Final](Keyword-Final)
-- [Classes](Monkey-language-reference)
-- [Methods](Monkey-language-reference)
+- [Classes](Monkey-language-reference#classes)
+- [Methods](Monkey-language-reference#methods)
 
 ## Examples
 

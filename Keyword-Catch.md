@@ -16,4 +16,4 @@ Multiple Catch sections may be declared within a Try/Catch block in order to han
 - [Throw](Keyword-Throw)
 - [Throwable](Class-monkey.lang.Throwable)
 - [End](Keyword-End)
-- [Exceptions](Monkey-language-reference)
+- [Exceptions](Monkey-language-reference#exceptions)

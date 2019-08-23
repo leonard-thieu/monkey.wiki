@@ -16,7 +16,7 @@ Please see the Interfaces section of the monkey language reference for more info
 
 - [Class](Keyword-Class)
 - [Interface](Keyword-Interface)
-- [Interfaces](Monkey-language-reference)
+- [Interfaces](Monkey-language-reference#interfaces)
 
 ## Examples
 
