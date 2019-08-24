@@ -73,7 +73,7 @@ Text may be enclosed in the following style tags to control text style. Style ta
 
 \*bold\*<br>
 %italic%<br>
-\`code\`<br>
+\`code\`
 
 _Example_
 
@@ -90,7 +90,7 @@ _Output_
 ### Lists
 
 \* Unordered list<br>
-\+ Ordered list<br>
+\+ Ordered list
 
 _Example_
 
@@ -122,7 +122,7 @@ Lists may contain paragraph separators.
 
 \| Header 1 | Header 2<br>
 \| Cell 1 | Cell 2<br>
-\| Cell 3 | Cell 4<br>
+\| Cell 3 | Cell 4
 
 Tables may not contain paragraph separators - a blank line ends the table.
 
@@ -150,7 +150,7 @@ _Output_
 \>>> Third level header<br>
 \>>>> Fourth level header<br>
 \>>>>> Fifth level header<br>
-\>>>>>> Sixth level header<br>
+\>>>>>> Sixth level header
 
 _Example_
 

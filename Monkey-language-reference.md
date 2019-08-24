@@ -103,6 +103,7 @@ By default, Monkey allows you to take certain shortcuts when programming.
 However, Monkey also offers a special Strict mode for programmers who prefer a stricter language definition.
 
 The differences between strict and non-strict mode are:
+
 - In non-strict mode, variable type, function return type and function parameter types can be optionally omitted. In this case they will default to Int. In strict mode, you must always specify the type of all variables, functions return values and function parameters.
 - In non-strict mode, Return statements can be omitted at the end of a function. In this case, a Return statement will be automatically generated that will return an appropriate default value for the function type. That is, False for bool, 0 for int and float, "" for string, [] for arrays and Null for objects. In strict mode, a function that does not return Void must end with a Return statement.
 - In non-strict mode, the brackets around function call parameters are optional if the function is being used as a statement, or if the function can be called with no parameters. In strict mode, all function call parameters must be enclosed in brackets.
@@ -602,39 +603,39 @@ Expressions are the parts of a program that perform calculations, make logical c
 | **Super** | Super |
 | _Literal_ | Literal |
 | _Identifier_ | Identifier |
-| &nbsp; | &nbsp; |
+| &nbsp; |
 | **.** _Identifier_ | Scope member access |
 | **(** _ExpressionSeq_ **)** | Invoke |
 | **[** _Expression_ **]** | Index |
-| &nbsp; | &nbsp; |
+| &nbsp; |
 | **+** | Unary plus |
 | **-** | Unary minus |
 | **~** | Bitwise complement |
 | **Not** | Boolean inverse |
-| &nbsp; | &nbsp; |
+| &nbsp; |
 | **\*** | Multiplication |
 | **/** | Division |
 | **Mod** | Modulus |
 | **Shl** | Bitwise shift left |
 | **Shr** | Bitwise shift left (signed) |
-| &nbsp; | &nbsp; |
+| &nbsp; |
 | **+** | Addition |
 | **-** | Subtraction |
-| &nbsp; | &nbsp; |
+| &nbsp; |
 | **&** | Bitwise 'and' |
 | **~** | Bitwise 'xor' |
-| &nbsp; | &nbsp; |
+| &nbsp; |
 | **\|** | Bitwise 'or' |
-| &nbsp; | &nbsp; |
+| &nbsp; |
 | **=** | Equals |
 | **<** | Less than |
 | **>** | Greater than |
 | **<=** | Less than or equals |
 | **>=** | Greater than or equals |
 | **<>** | Not equals |
-| &nbsp; | &nbsp; |
+| &nbsp; |
 | **And** | Condititonal 'and' |
-| &nbsp; | &nbsp; |
+| &nbsp; |
 | **Or** | Conditional 'or' |
 
 Operators are grouped by priority.
