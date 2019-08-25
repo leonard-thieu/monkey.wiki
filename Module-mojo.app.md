@@ -16,7 +16,7 @@ The app module contains the App class along with various support functions for c
 - <code>[DesktopMode](#DesktopMode) : [DisplayMode](Class-mojo.app.DisplayMode) ()</code>
 - <code>[DeviceHeight](#DeviceHeight) : [Int](Type-Int) ()</code>
 - <code>[DeviceWidth](#DeviceWidth) : [Int](Type-Int) ()</code>
-- <code>[DisplayModes](#DisplayModes) : DisplayMode[] ()</code>
+- <code>[DisplayModes](#DisplayModes) : [DisplayMode](Class-mojo.app.DisplayMode)[] ()</code>
 - <code>[EndApp](#EndApp) : [Void](Return-type-Void) ()</code>
 - <code>[GetDate](#GetDate) : [Int](Type-Int)[] ()</code>
 - <code>[GetDate](#GetDate(2)) : [Void](Return-type-Void) ( date:[Int](Type-Int) )</code>
@@ -68,7 +68,7 @@ On other targets, you cannot directly control the size of the graphics device vi
 
 <h4 id="DisplayModes"></h4>
 
-#### <code>Function DisplayModes : DisplayMode[] ()</code>
+#### <code>Function DisplayModes : [DisplayMode](Class-mojo.app.DisplayMode)[] ()</code>
 
 Gets an array of valid fullscreen display modes for use with [SetDeviceWindow](#SetDeviceWindow).
 
@@ -257,7 +257,7 @@ Class MyApp Extends App
     Method OnUpdate()
 
         If MouseHit(0)
-            If MouseY()\<DeviceHeight/2
+            If MouseY()<DeviceHeight/2
                 OpenUrl "http://www.monkeycoder.co.nz"
             Else
                 OpenUrl "mailto:blitzmunter@gmail.com"
