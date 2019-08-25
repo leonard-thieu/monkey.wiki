@@ -790,7 +790,7 @@ There may be any number of ElseIf blocks, or none. The final Else block is optio
 
 In addtion, a simple one line version of If is also supported:
 
-**If** _Expression_ [ **Then** ] _Statement_ [ **Else** _statement_ ]
+&emsp;&emsp;**If** _Expression_ [ **Then** ] _Statement_ [ **Else** _statement_ ]
 
 ### The Select statement
 
